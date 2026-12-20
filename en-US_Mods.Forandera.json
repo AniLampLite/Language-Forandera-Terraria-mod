@@ -1,0 +1,2248 @@
+{
+  "Items": {
+    "SkyFire": {
+      "DisplayName": "Sky Fire",
+      "Tooltip": "Using it will surely burn yourself."
+    },
+    "WhiteSalvation": {
+      "DisplayName": "White Salvation",
+      "Tooltip": "Forandera's first creation.\n\"May feathers soothe the pain...\""
+    },
+    "Forandera": {
+      "DisplayName": "Forandera Staff",
+      "Tooltip": "Fires a powerful penetrating soul shockwave.\nAn application of crystal magic and soul magic, Forandera's masterpiece.\n\"May redemption bloom in the midst of suffering...\""
+    },
+    "StarCross": {
+      "DisplayName": "Star Cross",
+      "Tooltip": "The darkness has already permeated the starry sky; can the stained Southern Cross still guide the way?"
+    },
+    "LooongSpear": {
+      "DisplayName": "Looong Spear",
+      "Tooltip": "Extremely effective against certain unworthy armies!"
+    },
+    "AK47": {
+      "DisplayName": "AK47",
+      "Tooltip": "Eternal classic, king of war.\nWola!"
+    },
+    "AK47SP": {
+      "DisplayName": "AK47-Fire Kirin",
+      "Tooltip": "The me you see, the me you see..."
+    },
+    "Destruction": {
+      "DisplayName": "Destruction",
+      "Tooltip": "Using this rapidly depletes health.\n-[c/DC143C:For all that is beautiful!]-"
+    },
+    "DuskEye": {
+      "DisplayName": "Dusk Eye",
+      "Tooltip": "Lingering projectiles deal continuous damage.\n\"Existence tends towards dusk.\""
+    },
+    "M2BP": {
+      "DisplayName": "M2",
+      "Tooltip": "Easily tears through steel."
+    },
+    "SilentPart": {
+      "DisplayName": "Silent Part",
+      "Tooltip": "Silence is the only sound this flute can make."
+    },
+    "True": {
+      "DisplayName": "Key of Realme",
+      "Tooltip": "Fires a splendid rain of arrows.\nSpecial attacks produce additional projectiles on hit.\n-[c/EE82EE:The forked beginnings will eventually converge at the end.]-"
+    },
+    "TrueS": {
+      "DisplayName": "Realm of Realme-Origin",
+      "Tooltip": "Fires a splendid rain of arrows.\nSpecial attacks produce additional projectiles on hit.\nRight-click to unleash a stream of homing arrows.\nGain the \"Love and Pity\" effect for 13 seconds after release, increasing damage by 10%.\nThe skill then enters cooldown.\n-[c/EE82EE:When flowers dare to fade, new life is born.]-"
+    },
+    "Tomato": {
+      "DisplayName": "Tomato",
+      "Tooltip": "Why is this not called a potato?"
+    },
+    "FSOH": {
+      "DisplayName": "Forandera-Seeds of Hopes",
+      "Tooltip": "Fires a magnificent crystal rainbow.\nThe pinnacle of soul-crystal technology, symbolizing someone's unwavering determination for eternal hope.\n\"Remember all the stories you meet, past and future.\""
+    },
+    "Malace": {
+      "DisplayName": "Malice",
+      "Tooltip": "Fires a large number of bone fragments with crude techniques.\n......\nThe pages of this book seem to be made of blood and broken bones.\nIt's clear that producing this book came at a great cost.\n\"The malice you emit is all aimed at your own sharp teeth.\""
+    },
+    "SCS": {
+      "DisplayName": "Starcross-The Illumination",
+      "Tooltip": "Left-click to slash and release homing shards that track enemies after a short delay.\nRight-click hits grant the player invincibility and charge the weapon.\nA charged left-click attack releases a barrage of projectiles.\n......\nAt the end of the star journey, you stand at the apex of all things.\nWielding this causes stars to orbit around you, and the Styx flows from your very being.\nThis scythe, shining with both light and darkness, brings a deathly redemption that none can escape.\n\"The Reaper is dead.\""
+    },
+    "SC": {
+      "DisplayName": "QLU-11",
+      "Tooltip": "Converts bullets into high-explosive grenades."
+    },
+    "Hypocricy": {
+      "DisplayName": "Hypocricy",
+      "Tooltip": "Fires a penetrating star.\n......\nSome witnessed federal warships falling from the sky towards Saint-Denis.\nBut after the city's destruction, no one found the precious experimental plants in the ruins of the laboratory.\nPeople prefer to hear what they want to hear.\n\"Is this really the peace you desire?\""
+    },
+    "Justice": {
+      "DisplayName": "Justice",
+      "Tooltip": "Fires a large number of spirits.\nSpirit projectiles grant the \"Ghost Frenzy\" effect on hit, increasing attack speed.\nWhile under \"Ghost Frenzy\", this weapon fires an additional giant spirit per attack.\n......\nBut it stands there,\nEven like a tower, even as mud and sand crumble away.\n\"Yet the balance has already been broken.\""
+    },
+    "SpadaHonor": {
+      "DisplayName": "Spada Honor",
+      "Tooltip": "Only forward!"
+    },
+    "HMBag": {
+      "DisplayName": "Hardmode Bag P1",
+      "Tooltip": "Contains some supplies that might be very useful:\nA spare cell phone,\nA decent fishing rod,\nSome gathered souls,\nA bag of life fruits,\nA potato,\n......\nShocking Encore edition!"
+    },
+    "HMBag2": {
+      "DisplayName": "Hardmode Bag P2",
+      "Tooltip": "Throw into Shimmer to open.\nYou have to prove you're not just standing still—think of it as... insurance?"
+    },
+    "YinYangStone": {
+      "Tooltip": "The unity of natural forces.",
+      "DisplayName": "Yin Yang Stone"
+    },
+    "TerraHeart": {
+      "Tooltip": "The color of the earth.",
+      "DisplayName": "Terra Heart"
+    },
+    "SoulsCrystal": {
+      "Tooltip": "A polymer of ethereal souls.",
+      "DisplayName": "Souls Crystal"
+    },
+    "CondenceAlloy": {
+      "Tooltip": "A special material forged with condensed power, extremely tough.",
+      "DisplayName": "Condense Alloy"
+    },
+    "BlessingRing": {
+      "DisplayName": "Blessing Ring",
+      "Tooltip": "+2 hp regen, +5% endurance.\nA delicate silver ring imbued with a certain maiden's blessing and wish."
+    },
+    "TaichiRibben": {
+      "DisplayName": "Taichi Ribben",
+      "Tooltip": "2 defense.\n+2 life regen.\n+20 max health and mana."
+    },
+    "AresBadge": {
+      "DisplayName": "Ares Badge",
+      "Tooltip": "+15% damage and 12% crit chance."
+    },
+    "BloodGodDust": {
+      "DisplayName": "Blood God Dust",
+      "Tooltip": "The blood dust of a deceased god.\n\"That war was a long time ago, but I still remember clearly.\"\n\"The hero who wielded the crimson moon blade cut down all the sinful corruption.\""
+    },
+    "BloodGodBadge": {
+      "DisplayName": "Blood God Badge",
+      "Tooltip": "+20% damage and 12% crit chance.\n...\nSuffering and pain are the source of the Blood God's power.\nThis badge represents the cruelty and tyranny of the Blood God."
+    },
+    "CompassLantern": {
+      "DisplayName": "Compass Lantern",
+      "Tooltip": "All attacks inflict the Death Sea effect.\nSlightly resists the Death Sea effect.\n+20% damage and crit chance.\n+100 max health.\nWhile invulnerable, significantly increases damage, crit chance, and attack speed.\nWhen health is below 50%/25% of base health, gain +5 defense, +10 life regen, and +10% endurance per stack.\nDeath Sea: lose 1800 health per second.\n......\n\"You will have the power to crush gods... just kidding.\"\n\"You have proven your strength to me, so this honor is yours.\""
+    },
+    "EndnessRedCube": {
+      "DisplayName": "Endness Red Cube",
+      "Tooltip": "+300 max health.\nWhen health is below 50%, gain +10 defense, +6 life regen, and +10% endurance.\n......\nThis mysterious cube contains the Blood God's powerful regenerative force.\nThe energy within still whispers endlessly."
+    },
+    "NewlifeBless": {
+      "DisplayName": "Newlife Bless",
+      "Tooltip": "+4 life regen and +5% endurance.\n+50 max health and mana.\nWhile invulnerable, greatly increases attack speed.\n...\nJust a metal flower, but its petals are made of soul matter.\nYou can faintly feel the power of hope."
+    },
+    "BloodQuartzFlower": {
+      "DisplayName": "Blood Quartz Flower",
+      "Tooltip": "Summon the Bloom of Blood. No consume.\nPossible effects: [c/DC143C:Acute Blood Loss].\n......\nThe Blood God, a brutal and cunning enemy.\nWe paid a heavy price to defeat it, yet it still escaped.\nThat creature absorbs holy power to rebuild its body; we cannot let it succeed.\nBe extremely careful—even weakened, it is not to be underestimated."
+    },
+    "BloodGodDust2": {
+      "DisplayName": "Dust of Pain",
+      "Tooltip": "The remaining soul of the Blood God mixed into its blood and turned into dust.\nPerhaps you can use it to craft Blood God-themed items.\nAlthough the blood body is broken, the Blood God's core is not destroyed.\nAs long as suffering persists in the world, it may return...\n\"But why does the ache only get worse?\""
+    },
+    "BloodgoldAngel": {
+      "DisplayName": "Bloodgold Angel",
+      "Tooltip": "Fires bloodgold blade shards that pierce the soul."
+    },
+    "COP357": {
+      "DisplayName": "COP357-Bloodgold",
+      "Tooltip": "Not just four bullets."
+    },
+    "BloodstainHonour": {
+      "DisplayName": "Bloodstain Honour",
+      "Tooltip": "Fires a bloodgold shockwave."
+    },
+    "Inferno": {
+      "DisplayName": "Inferno",
+      "Tooltip": "Summons a blood beetle."
+    },
+    "PaperSword": {
+      "DisplayName": "Paper Sword",
+      "Tooltip": "Like something you'd make in class."
+    },
+    "DonQuixote": {
+      "DisplayName": "Don Quixote",
+      "Tooltip": "Successful or not, I am who I am;\nI am my biggest friend and enemy."
+    },
+    "EOM": {
+      "DisplayName": "Arid Love",
+      "Tooltip": "The Cooperator's final answer.\nUse to summon the Divinity of Despair.\nPossible effects: [c/DC143C:Mental Trauma], [c/DC143C:Desolate].\n...\nJust a bloodstained shortsword.\n\"Since the gods have chosen me as the sacrifice,\nI shall offer my blood as the guide, that you may bring the gods down.\nFear not. I am ready to give everything for this truth.\nFarewell, the star that never shines.\""
+    },
+    "Mixue": {
+      "Tooltip": "A strange ice cream, it may belong to a big snowman.",
+      "DisplayName": "Mixue Wand"
+    },
+    "Venus": {
+      "DisplayName": "Venus",
+      "Tooltip": "This sword is enough to bury the night; its power comes from the pursuit of endless beauty."
+    },
+    "OpticalLimit": {
+      "Tooltip": "This bow is ready to pierce the heavens; it will annihilate everything that obstructs you.",
+      "DisplayName": "Optical Limit"
+    },
+    "NeonLimit": {
+      "Tooltip": "This staff points to the origin of light; endless stars are born from this place.",
+      "DisplayName": "Neon Comet"
+    },
+    "GalaxyAria": {
+      "Tooltip": "This object draws the echoes of stars; their waves will submerge the enemy.",
+      "DisplayName": "Galaxy Aria"
+    },
+    "RealismMetal": {
+      "Tooltip": "These metals seem to come from the overflowing energy of the universe, perhaps able to transform into any substance.\n...\nForandera's explanation:\nIt is pure existence.\nThis purity contains no limitation, nor any specific content—it is empty, quietly coinciding with itself.\nSo-called shaping is to impose definitions, which is also a form of negation.\nYou sketch a contour onto this empty existence, dissolving its boundless freedom, and it slowly settles from flowing change into a concrete, solid existence.\nBut know that its omnipotence is precisely its utter poverty. The more it can become everything, the more empty it is inside.",
+      "DisplayName": "Realism Metal \"Crystal of Mind\""
+    },
+    "HollowDevourer": {
+      "DisplayName": "Hollow Devourer",
+      "Tooltip": "Fires highly corrosive penetrating heavy jets.\nCollapse: halves defense."
+    },
+    "Dismemberment": {
+      "Tooltip": "This sword needs no adornment; it comes from the very concept of 'dismemberment'.",
+      "DisplayName": "Dismemberment"
+    },
+    "MetalBass": {
+      "DisplayName": "Metal Bass",
+      "Tooltip": "C a t s L o v e F i s h"
+    },
+    "StarSeeds": {
+      "Tooltip": "An elusive substance whose emblem does not seem to belong to the Cooperator.\nBut undeniably, they are beautiful and transcendent.",
+      "DisplayName": "Star Seeds"
+    },
+    "NamelessEpic": {
+      "Tooltip": "Begins the Lamplighter's final trial.\nPossible effects: [c/DC143C:Death Sea], Starover Collapse, Acute Blood Loss, Gene Breakdown, Stun.\n......\nAnother day, the lighthouse shines, light tearing through darkness.\n'The story is not over.'",
+      "DisplayName": "Nameless Epic"
+    },
+    "EpicFragments": {
+      "Tooltip": "\"The old city-state, along with its dream of revival, was destroyed.\nBlood flowed like a river. Blood branches, swollen with congestion, grew wildly upwards, obscuring the entire sky.\nWhy stand up? I asked myself too many times.\nBut there was little time to reminisce.\nI only remember the final moment—a downpour of blood.\nWith pride and memories flowing away.\"\n...\n\"After you set sail, there was a rainstorm\nThat transformed blood and sea.\nI witnessed it firsthand, making memories fade.\nIn a daze, I saw the old figure return.\"\n——The Lamplighter",
+      "DisplayName": "Epic Fragments-Bloom of Blood"
+    },
+    "BloodgoldPickaxe": {
+      "Tooltip": "Pick and axe? Pickaxe!",
+      "DisplayName": "Bloodgold Pickaxe"
+    },
+    "SuperHunter": {
+      "DisplayName": "Super Hunter",
+      "Tooltip": "For the dream in the heart."
+    },
+    "TougueFish": {
+      "Tooltip": "Sure, it wants to be overwhelmingly powerful.",
+      "DisplayName": "Tongue Fish"
+    },
+    "Mantle": {
+      "Tooltip": "Now it's volcano time!",
+      "DisplayName": "Mantle"
+    },
+    "CondenseSword": {
+      "Tooltip": "Buy now! The molten slag spark offer has expired!",
+      "DisplayName": "Condense Nepal Saber"
+    },
+    "CondensePick": {
+      "Tooltip": "Don't you want to mine hellstone?",
+      "DisplayName": "Condense Pick"
+    },
+    "KOE": {
+      "DisplayName": "Key of Emptiness",
+      "Tooltip": "Hear and hear all the voices trapped within thee..."
+    },
+    "KOR": {
+      "DisplayName": "Key of Radiance",
+      "Tooltip": "May all that is beautiful be blessed..."
+    },
+    "RedBeg": {
+      "DisplayName": "Red Bag",
+      "Tooltip": "Gongs and drums resound."
+    },
+    "BossBagBoB": {
+      "DisplayName": "Boss Bag - Bloom of Blood",
+      "Tooltip": "You have overcome hardships. Right-click to claim the fruits of victory."
+    },
+    "DespairShadow": {
+      "DisplayName": "Despair Shadow",
+      "Tooltip": "Converts arrows into Shadow Vectors.\nProjectiles inflict Collapse.\nCollapse: halves defense.\n'Bone-deep and unforgettable... no longer with heart.'"
+    },
+    "Lampwick": {
+      "DisplayName": "Lampwick",
+      "Tooltip": "A key that stores special research findings on the Styx\nCan be used to craft special accessories\nFashioning it into a lampwick is the Lamplighter's personal hobby\nIt seems to be faintly giving off an iridescent glow\n\"Maybe it really can work a miracle... who knows.\""
+    },
+    "Notthebees": {
+      "DisplayName": "Calamibee ball",
+      "Tooltip": "The jungle emperor will be furious."
+    },
+    "SpiritsTotem": {
+      "DisplayName": "Spirits Totem",
+      "Tooltip": "+5 defense, +15% summon damage, +2 minion slots."
+    },
+    "UndyingHeroicSoul": {
+      "DisplayName": "Undying Heroic Soul",
+      "Tooltip": "A substance left after defeating the nightmare of the present world.\nLooks like a black... teardrop?\n\"Never-fading memory.\""
+    },
+    "AnchorofRealism": {
+      "DisplayName": "Anchor of Realism",
+      "Tooltip": "An exquisite and powerful heavy firearm that fires energy shots alongside bullets.\nEnergy shots can pierce infinitely and apply various debuffs.\n\"The direction of fate, determined not to forget.\""
+    },
+    "GSG": {
+      "DisplayName": "Grid of Star",
+      "Tooltip": "Sword energy hits produce homing sparks.\nAn elegant longsword that seems to drag everything into a veil.\n\"The lighthouse is eternal, with brightly spark shines.\""
+    },
+    "LunarIris": {
+      "DisplayName": "Lunar Iris",
+      "Tooltip": "Using this blade rapidly restores your broken body and soul.\nRight-click to parry an enemy successfully, restoring HP, enhancing left-click attacks, and releasing ranged projectiles.\nEach attack leaves a petal at your location, which lightly tracks enemies.\nEach upgrade increases damage, range, and mechanics.\nI: Initial effects.\nII: Special attack damage multiplier increased.\nIII: Gains normal ranged attack, special attack enhanced.\nIV: Petals and sword energy explosions on hit, special attack fires 3 projectiles.\nV: Explosion and special attack damage multipliers increased.\nVI: ???\nCurrent Level: I\nI: \"A sealed blade that grows stronger as you grow.\""
+    },
+    "LunarIris2": {
+      "DisplayName": "Lunar Iris",
+      "Tooltip": "Using this blade rapidly restores your broken body and soul.\nRight-click to parry an enemy successfully, restoring HP, enhancing left-click attacks, and releasing ranged projectiles.\nEach attack leaves a petal at your location, which lightly tracks enemies.\nEach upgrade increases damage, range, and mechanics.\nI: Initial effects.\nII: Special attack damage multiplier increased.\nIII: Gains normal ranged attack, special attack enhanced.\nIV: Petals and sword energy explosions on hit, special attack fires 3 projectiles.\nV: Explosion and special attack damage multipliers increased.\nVI: ???\nCurrent Level: II\nII: \"A good blade, said to be a gift from someone to their close friend.\""
+    },
+    "LunarIris3": {
+      "DisplayName": "Lunar Iris",
+      "Tooltip": "Using this blade rapidly restores your broken body and soul.\nRight-click to parry an enemy successfully, restoring HP, enhancing left-click attacks, and releasing ranged projectiles.\nEach attack leaves a petal at your location, which lightly tracks enemies.\nEach upgrade increases damage, range, and mechanics.\nI: Initial effects.\nII: Special attack damage multiplier increased.\nIII: Gains normal ranged attack, special attack enhanced.\nIV: Petals and sword energy explosions on hit, special attack fires 3 projectiles.\nV: Explosion and special attack damage multipliers increased.\nVI: ???\nCurrent Level: III\nIII: \"A blood-drinking blade, the power of the Blood God's remains is awakening it.\""
+    },
+    "LunarIris4": {
+      "DisplayName": "Lunar Iris",
+      "Tooltip": "Using this blade rapidly restores your broken body and soul.\nRight-click to parry an enemy successfully, restoring HP, enhancing left-click attacks, and releasing ranged projectiles.\nEach attack leaves a petal at your location, which lightly tracks enemies.\nEach upgrade increases damage, range, and mechanics.\nI: Initial effects.\nII: Special attack damage multiplier increased.\nIII: Gains normal ranged attack, special attack enhanced.\nIV: Petals and sword energy explosions on hit, special attack fires 3 projectiles.\nV: Explosion and special attack damage multipliers increased.\nVI: ???\nCurrent Level: IV\nIV: \"A shining blade, said to have been used by its owner to slay fallen evil gods.\""
+    },
+    "LunarIris5": {
+      "DisplayName": "Lunar Iris",
+      "Tooltip": "Using this blade rapidly restores your broken body and soul.\nRight-click to parry an enemy successfully, restoring HP, enhancing left-click attacks, and releasing ranged projectiles.\nEach attack leaves a petal at your location, which lightly tracks enemies.\nEach upgrade increases damage, range, and mechanics.\nI: Initial effects.\nII: Special attack damage multiplier increased.\nIII: Gains normal ranged attack, special attack enhanced.\nIV: Petals and sword energy explosions on hit, special attack fires 3 projectiles.\nV: Explosion and special attack damage multipliers increased.\nVI: ???\nCurrent Level: V\nV: \"A fully liberated blade; as you wield it, you can feel a wisp of ethereal thought.\"\n......\nWhat's past is past; what awaits is new life."
+    },
+    "CrudeShell": {
+      "Tooltip": "Homemade craftsmanship, reliable quality... or not?",
+      "DisplayName": "Crude Shell"
+    },
+    "BloodgoldBar": {
+      "Tooltip": "A substance mixed with blood and soul, resembling metal in appearance.\nYou seem to hear an extremely subtle lament.",
+      "DisplayName": "Bloodgold Bar"
+    },
+    "BloodgodRocket": {
+      "Tooltip": "Actually no different from ordinary grenades.",
+      "DisplayName": "Bloodgod Rocket"
+    },
+    "PotatoCell": {
+      "Tooltip": "+4 minion slots.\n-45% summon damage.\n\"Now I want you to leave.\"",
+      "DisplayName": "Potato Cell"
+    },
+    "Potato": {
+      "Tooltip": "A special dish made by Forandera.\nA plush toy? No, it's a hearty meal for 30 minutes.\nDoesn't look like an ordinary potato.\nIt's delicious, remember to eat it while it's hot.\n\"I added a little bit of care... and a little bit of magic!\"",
+      "DisplayName": "Mysterious Potato"
+    },
+    "Cakelie": {
+      "Tooltip": "+3 life regen.\nYou feel like you'll get your cake soon.\n\"Cake is not a lie. Cake is delicious.\"",
+      "DisplayName": "Cakelie"
+    },
+    "ATE": {
+      "Tooltip": "+40% endurance.\n-30% generic damage.\n-100% crit chance.\n\"Perfect for those it suits.\"\n\"The true god returns.\"",
+      "DisplayName": "ATE"
+    },
+    "SyringeGun": {
+      "Tooltip": "Fires darts or injects medicines.",
+      "DisplayName": "Syringe Gun"
+    },
+    "HealthBT": {
+      "Tooltip": "-100 HP, gain a brief 'Incredible Moment' buff.",
+      "DisplayName": "Combat Stimulant"
+    },
+    "M200": {
+      "Tooltip": "Additionally increases movement speed when used.",
+      "DisplayName": "M200-Illusionary God"
+    },
+    "LegenderyF": {
+      "Tooltip": "Smile, my proud child,\nThe sinking land blooms with flowers of hope;\nI will remember, my proud child,\nYour vow to expel suffering and pain;\nHave a beautiful dream, my proud child,\nYour answer is exactly yourself.\n...\n\"What is the far side of the moon?\"\n\"The back of the moon?\"\n\"No, not just the back of the moon, but also the entire starry sky behind it.\"\n——A conversation at some point",
+      "DisplayName": "Epic Fragments - Divinity of Despair, Forandera"
+    },
+    "BossBagDoD": {
+      "Tooltip": "Smells like chocolate. (It's a treasure bag!)",
+      "DisplayName": "Belated Gift"
+    },
+    "BossBagD": {
+      "DisplayName": "Boss Bag-Dead Falcon A-120",
+      "Tooltip": "Perhaps some relics."
+    },
+    "BookofRelife": {
+      "Tooltip": "Fires a rain of projectiles.\n\"The journey of a mortal confronting a god.\"",
+      "DisplayName": "Book of Relife"
+    },
+    "AK47SSP": {
+      "Tooltip": "The king's power flows at your fingertips!",
+      "DisplayName": "AK47-Royal Heart"
+    },
+    "ZeroRebirth": {
+      "Tooltip": "Throws a multitude of infinitely piercing but heavily decaying flying sickles.",
+      "DisplayName": "Zero Rebirth"
+    },
+    "Enderwish": {
+      "DisplayName": "Dream of Finality",
+      "Tooltip": "Does not occupy summon or pet slots.\nSummons a Forandera doll to fight alongside you.\nProvides a 20% damage bonus.\nThe radiance of hope purifies all.\n\"Ahoge power.\""
+    },
+    "GeneSegment": {
+      "Tooltip": "Using this causes genetic infection.\nCan be purified or used to attract more valuable prey.\nGenetic Infection: -5 life regen, +15% attack.",
+      "DisplayName": "Gene Segment"
+    },
+    "MGS": {
+      "DisplayName": "Mutant Gene Stabilizer",
+      "Tooltip": "+50 max health, but you take 5% more damage."
+    },
+    "RC": {
+      "DisplayName": "Strange Card",
+      "Tooltip": "Enemies are much more likely to target you.\nBecause party!!!"
+    },
+    "BloodgodBullet": {
+      "DisplayName": "Bloodgod Bullet",
+      "Tooltip": "Hits cause 8 seconds of Acute Blood Loss.\nAcute Blood Loss: -360 health per second.\nThis ammo can pierce multiple small enemies or hit a single large target multiple times, with significant damage decay per pierce."
+    },
+    "BloodgodShackle": {
+      "DisplayName": "Bloodgod Shackle",
+      "Tooltip": "4 defense.\n30 damage.\nAdditional health recovery.\nAllows dashing.\nDash works like Shield of Cthulhu but with longer range.\nHitting enemies reduces cooldown."
+    },
+    "BloodHairpin": {
+      "DisplayName": "Blood Hairpin",
+      "Tooltip": "Summons a Blood Spawn. You'd better stay away from her..."
+    },
+    "Readme": {
+      "DisplayName": "The Book of Cooperation (Read me)",
+      "Tooltip": "Here we go?\nThis journey is different.\nThe girl with silver-white long hair is watching you.\nLet's witness together the answer she seeks.\nAs your settlement expands, diligent community members will soon visit.\nYour journey will be more enjoyable.\nIf you have enough townsfolk, the Grand Archon will take notice.\nProve your courage to him.\nSoon after, a mysterious figure will arrive.\nWhat will she do? Perhaps just watch from the sidelines? No one knows.\nA distorted plague has erupted in the space layer; beware of deadly infections.\nYou can also bravely craft wings and follow in the footsteps of those before you.\nGather familiar materials to forge new weapons, defeat the Wall of Flesh, and exploration has just begun.\nWhen the Wall of Flesh collapses with a thunderous roar, and the souls bound in the world are liberated,\nTownsfolk will start selling more items, enough to deal with new threats.\nIf you have the power to protect yourself, use the blood dust sold by the Cooperator and a crystal fragment to synthesize a quartz flower, and take revenge on the fallen Blood God.\nCollect weapons and materials obtained along the way—they'll be used to craft even more powerful items later.\nFollow the path you know well and defeat the conspiracy on the far side of the moon.\nA trial, an answer—pick up the shortsword from the Cooperator and unlock the secret behind her.\nThe bright light begins to fade, but all is not over.\nWield the scythe that symbolizes light and darkness, take up the lamp of infinite light, and tear apart all darkness."
+    },
+    "A180": {
+      "DisplayName": "A180",
+      "Tooltip": "Pours out bullets at high speed; logistics will have a meltdown.\nScratches at lightning speed."
+    },
+    "TSG": {
+      "DisplayName": "Peregrine Falcon SMG",
+      "Tooltip": "A heavily customized Vector SMG with extreme fire rate.\nThe Peregrine Squadron was responsible for imperial aerial operations, nearly wiped out in an atmospheric infection incident."
+    },
+    "LeAMHS": {
+      "DisplayName": "Epic Fragments-Atmospheric Maternal Heterogeneity Syndrome",
+      "Tooltip": "The spore left its obituary to the world.\nThe beast that ran for the sky is already dead.\nIt will turn into rust rain, eroding the wounds of the earth.\nCorroded skills, corroded steel, corroded souls.\nBut what is more intense than ancient tides,\nEnough to dissolve all lines?\n...\n\"Absurd as it is, it's just the tip of the iceberg of what I once saw.\nAnd what I see today—you are enough to tear filth into falling clouds.\nContinue to prove your courage and ignite it into an explosive new star.\"\n——The Archon"
+    },
+    "FallenVine": {
+      "Tooltip": "Every contact is agonizing to the bone.",
+      "DisplayName": "Fallen Vine"
+    },
+    "BloodSharp": {
+      "Tooltip": "Hunts and pierces your enemies.",
+      "DisplayName": "Blood Sharp"
+    },
+    "ENSD": {
+      "DisplayName": "Equation-Normal Stability Device",
+      "Tooltip": "+15 Melee and Ranged critical chance.\n-50% Magic damage.\n-25% Summon damage.\n\"This isn't a stun baton; it's a technological marvel.\""
+    },
+    "GreenSpar": {
+      "DisplayName": "Green Green Green Spar",
+      "Tooltip": "+5% summon damage per 100 max mana.\n-20% mana cost.\n-50% melee damage.\n-25% ranged damage.\n\"Is love and justice a stereotype?\""
+    },
+    "FearfulPheromone": {
+      "DisplayName": "Fearful Pheromone",
+      "Tooltip": "Summon Atmospheric Maternal Heterogeneity Syndrome. No consume.\n......\nThis pheromone can attract a powerful plague creature.\nBy analyzing its information, we can gain more clues about the atmospheric plague."
+    },
+    "ConS": {
+      "DisplayName": "Condense Rapier",
+      "Tooltip": "Flies out to pierce enemies."
+    },
+    "RayshotPart": {
+      "Tooltip": "Universal manufacturing parts, highly modifiable.",
+      "DisplayName": "Weapon production parts I"
+    },
+    "RayshotHandgun": {
+      "Tooltip": "High-precision large-caliber handgun.",
+      "DisplayName": "Rayshot Handgun"
+    },
+    "DepletedUraniumBox": {
+      "Tooltip": "Hits cause 5 seconds of Radiation effect.\nSpecial depleted ammunition for top-tier units, reduces enemy attack power and deals sustained damage.\nExcellent penetration and can cripple enemies—highly effective.\nBut friendly creatures hit by it become mildly agitated.\nRadiation:\n-30% contact damage.\n-180 + 15 * remaining time (seconds) health per second.\nInfinite ammo.",
+      "DisplayName": "Depleted Uranium Box"
+    },
+    "TSGPart": {
+      "Tooltip": "Advanced universal parts for crafting powerful weapons.",
+      "DisplayName": "Weapon production parts II"
+    },
+    "StunBullet": {
+      "DisplayName": "Stun Bullet",
+      "Tooltip": "King Cobra-issue control hollow-point ammunition.\nPermanently reduces enemy knockback resistance (does not affect bosses).\nHitting players reduces their movement speed."
+    },
+    "BloodgodBulletEP": {
+      "DisplayName": "Endness Bloodgod Bullet Box",
+      "Tooltip": "Infinite ammo box that causes massive bleeding damage.\n\"More fun!\""
+    },
+    "StunBulletEP": {
+      "DisplayName": "Endness Stun Bullet Box",
+      "Tooltip": "Infinite ammo box that reduces enemy knockback resistance.\n\"Now no one can move happily.\""
+    },
+    "KCBadge": {
+      "Tooltip": "Increases speed and max run speed; immune to fall damage.\nTo the highest peaks, to the deepest abysses...",
+      "DisplayName": "King Comba Badge"
+    },
+    "WufrumMiaodao": {
+      "DisplayName": "Wulfrum Miaodao",
+      "Tooltip": "Not a meow blade..."
+    },
+    "Fxxk": {
+      "Tooltip": "Eating it causes excruciating pain.\nSomeone stole the Community Committee Member's secret sauce recipe and put it into practice—this is the origin of the Umbrella Corporation.\nSince Stinkbug Sauce was born, the Stellar Plague was born.\nThe origin of the war between Defenders and Infiltrators is that one founder gave the other Stinkbug Sauce.\nIn one episode, the director mistakenly used a can of Stinkbug Sauce, and Popeye was cancelled.\nAfter Stinkbug Sauce was released, \"Pinduoduo\" was never stolen again.\nSince the Ice Shooter zombie poured Stinkbug Sauce on the ice, no plants have grown on the lawn.\nAmericans used Stinkbug Sauce to control invasive Asian carp—it worked wonders.",
+      "DisplayName": "Stinkbug Sauce"
+    },
+    "H12": {
+      "Tooltip": "2 defense.\nThis accessory's defense rivals a Chlorophyte Summon Helmet—try it now!",
+      "DisplayName": "12 Hallowed Bar Tied To The Head"
+    },
+    "RefineGCM": {
+      "Tooltip": "+100 max health.\nWhen health is below 50%, gain +5 defense and +2 life regen.\nFilters the negative effects of genetic infection.\nYou feel your body assimilating with the plague strain,\nBut perhaps, now it is no threat.",
+      "DisplayName": "Refine Symbiont"
+    },
+    "FleurDeLis": {
+      "Tooltip": "Standard-issue heavy saber of the Iris Army, can be used as a command sword or in combat.\nThis one doesn't seem to be authenticated.",
+      "DisplayName": "Fleur De Lis"
+    },
+    "ConSoulLight": {
+      "Tooltip": "+1 minion slot, +5% summon damage.",
+      "DisplayName": "Condense Soul Light"
+    },
+    "StoryBecauseOfYou": {
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 1/7.",
+      "DisplayName": "Story Because Of You"
+    },
+    "StoryBecauseOfYou6": {
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 6/7.",
+      "DisplayName": "Story Because Of You"
+    },
+    "StoryBecauseOfYou5": {
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 5/7.",
+      "DisplayName": "Story Because Of You"
+    },
+    "StoryBecauseOfYou4": {
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 4/7.",
+      "DisplayName": "Story Because Of You"
+    },
+    "StoryBecauseOfYou3": {
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 3/7.",
+      "DisplayName": "Story Because Of You"
+    },
+    "StoryBecauseOfYou2": {
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 2/7.",
+      "DisplayName": "Story Because Of You"
+    },
+    "ForanderaQuartz": {
+      "DisplayName": "Forandera Quartz",
+      "Tooltip": "+100 max health.\nProvides additional effects based on current health.\nWhen health is above 25%: +10% damage and +10% crit chance.\nWhen health is below 25%: +20 defense and +5 life regen.\n...\nSomehow, you think of a crystal.\nThis is the last piece missing from the Reminisce accessory."
+    },
+    "ScorchingSun": {
+      "Tooltip": "Can parry and ignite enemies.",
+      "DisplayName": "Scorching Sun"
+    },
+    "SilvermoonKnight": {
+      "DisplayName": "Silvermoon Knight",
+      "Tooltip": "Left-click to attack as a javelin, inflicting Collapse.\nRight-click to block and charge.\nA wide-bladed giant gun that once belonged to a witty guardian.\nThe will of a person shines brighter than the reflection of metal.\nCollapse: halves defense."
+    },
+    "TwilightWitch": {
+      "DisplayName": "Twilight Witch",
+      "Tooltip": "Fires three random projectiles from the following:\nRed: increases movement speed.\nOrange: infinite pierce through walls and enemies.\nBlue: explodes, creating fragments.\nGreen: short-range tracking.\nPurple: inflicts \"Collapse\".\nWhite: ignores invincibility frames.\n\"After coming this far, don't disappoint my expectations.\"\nCollapse: halves defense."
+    },
+    "DeadBossS": {
+      "DisplayName": "Military Pager",
+      "Tooltip": "Summon Dead Falcon. No consume.\nPossible debuffs: Gene Infection, Gene Breakdown.\n......\nThis is a plague-infected fighter; our mission is to bring it peace."
+    },
+    "M1887": {
+      "DisplayName": "M1887",
+      "Tooltip": "Can't spin, but can still blow a hole in intruders."
+    },
+    "MiddleFinger": {
+      "DisplayName": "Middle Finger",
+      "Tooltip": "Summons a familiar skull head.\n'According to survivors, someone gave these weird infected creatures the middle finger as they died.'\n'It seems there really was such a funny warrior.'"
+    },
+    "Midnight": {
+      "DisplayName": "Midnight",
+      "Tooltip": "A book bound in aluminum alloy, custom-made at some expense.\nThe cover shows the moon shining in deep space; the contents seem to be fairy tales...\nThe owner seemed to realize their time was short."
+    },
+    "LegenderyD": {
+      "DisplayName": "Epic Fragments-Dead Falcon",
+      "Tooltip": "Without wings, we do not belong to the sky.\nSo we picked up wax and created wings.\nAnd then we soared proudly through the sky.\n\"We will eventually die,\" we said.\n\"Our story will be remembered,\" we said.\nUntil the scorching sun melted the dreams,\nWe fell into the sea and died.\n...\n\"I have heard of the deeds of the Peregrine heroes.\nGuardians of the sky, I will pray that the filth on your bodies fades, and your souls return to the earth.\"\n——The Star Facilitator, Forandera"
+    },
+    "StarColor": {
+      "DisplayName": "Star Color",
+      "Tooltip": "Starfall."
+    },
+    "StarEntropy": {
+      "DisplayName": "Star Entropy",
+      "Tooltip": "Judgment descends from heaven."
+    },
+    "BloodgoldBody": {
+      "DisplayName": "Bloodgold Robe",
+      "Tooltip": "22 Defense.\n-5% damage taken.\n+5% crit chance."
+    },
+    "BloodgoldHead": {
+      "DisplayName": "Bloodgold Hood",
+      "Tooltip": "10 Defense.\n+10% magic damage.\n+3% magic crit chance.\n+50 max mana."
+    },
+    "BloodgoldLegs": {
+      "DisplayName": "Bloodgold Legging",
+      "Tooltip": "18 Defense.\n+1 life regen.\n+15% movement speed."
+    },
+    "CurtainShattered": {
+      "DisplayName": "Curtain Shattered",
+      "Tooltip": "Greatly increases max health, max mana, and life regeneration.\n\"A tiny fragment of divine authority is still beyond mortal endurance.\"\n\"Gaining it may not be enough to fight everything, but...\"\n\"From the very beginning, you had almost nothing.\"\n\"Now, you have almost everything you lack.\"\n\"Perhaps fate can still take everything from you in the future.\"\n\"But it cannot take away who you are.\"\n\"When you realize that, fate's sneer can never touch you again.\""
+    },
+    "GreatDesecrate": {
+      "DisplayName": "Great Desecrate",
+      "Tooltip": "Left-click throws a desecration javelin.\nRight-click throws two desecration discs.\nJavelin hits enemies 3 times with increasing damage.\nDiscs home in and can hit up to 3 enemies.\n\"The scepter of the god-burier. It seems you've gained her trust.\""
+    },
+    "NamelessBlade": {
+      "DisplayName": "Nameless Blade",
+      "Tooltip": "Left-click for a clean melee slash.\nRight-click uses a mysterious cost to unleash a ranged skill.\nRanged projectiles deal 25% of your damage.\n\"???\"\n-[c/FFFF00:Donor Content]-\n-[c/FFFF00:Donor_Huangmo86]-"
+    },
+    "BloodgoldArrow": {
+      "DisplayName": "Bloodgold Arrow",
+      "Tooltip": "This arrow can pierce multiple small enemies or hit a single large target multiple times.\nInflicts Acute Blood Loss.\nSignificant damage decay per pierce.\nAcute Blood Loss: -360 health per second."
+    },
+    "QSJ193": {
+      "Tooltip": "Fast and precise compact sidearm.",
+      "DisplayName": "QSJ193"
+    },
+    "CollisionGunStock": {
+      "Tooltip": "+10% ranged use speed, +5% ranged crit chance.",
+      "DisplayName": "Collision Gun Stock"
+    },
+    "A4": {
+      "Tooltip": "Tears enemies apart like paper.\nMod crossover - Everlasting Lamp.",
+      "DisplayName": "A4 Rifle"
+    },
+    "Redruin1": {
+      "DisplayName": "Red Ruin",
+      "Tooltip": "Blade hits steal health from enemies to heal you.\n...\nBlood became rivers, surging across the land; the once glorious capital was stained with thick blood, now in ruins.\nThe false god who caused this catastrophe fled without a trace.\nStars and flesh merge in the heat; the forging flames carry the smell of flesh.\nThe stars guide you—you and it are destined to fight.\n-[c/FFFF00:Donor Content]-\n-[c/FFFF00:Donor_叶阳淮云醉巧]-"
+    },
+    "Redruin2": {
+      "DisplayName": "Red Ruin-II",
+      "Tooltip": "Blade hits steal health from enemies to heal you.\n...\nTo find that despicable false god, the girl entrusted the remnants of its flesh to you.\nAfter absorbing the false god's flesh, the eye on the crossguard opened.\nWhen you wield this blade, the eye will look toward the direction of the false god of flesh.\nThe remaining blood is activated—only one victor can remain.\n-[c/FFFF00:Donor Content]-\n-[c/FFFF00:Donor_叶阳淮云醉巧]-"
+    },
+    "Redruin3": {
+      "DisplayName": "Red Ruin-III",
+      "Tooltip": "Blade hits steal health from enemies to heal you.\n...\nWhen the blade sings, blood mist spreads.\nThe remaining blood is activated—only one victor can remain.\nBut this is still not enough; a mere false god is not a heavy enough weight.\nThe war never ends, the strife continues.\n-[c/FFFF00:Donor Content]-\n-[c/FFFF00:Donor_叶阳淮云醉巧]-"
+    },
+    "MemoryCoin": {
+      "DisplayName": "Memory Coin",
+      "Tooltip": "Can be used to obtain something never gained or once lost.\nChoose one among: Grid of Star / Seeds of Hope / Anchor of Realism / Lunar Iris (Level 5) / Story Because Of You (Level 6)."
+    },
+    "MagicAmulic": {
+      "DisplayName": "Magic Amulic",
+      "Tooltip": "When current health is not less than base health:\n+30 defense and -10% damage taken.\nBase health: only counts permanent health from Life Crystals or Life Fruits.\nExcludes temporary health from potions or accessories.\n\"The Peregrine Squadron soldiers also had contact with those who knew magic.\"\n\"Mages would give them these charms for safety, praying for their safe return.\"\nIt looks like it could hang on the silver chain you've seen."
+    },
+    "PureSpar": {
+      "DisplayName": "Pure Spar",
+      "Tooltip": "Reduces damage from debuffs.\nGains extra defense when suffering Mental Trauma.\nMental Trauma - source: Divinity of Despair.\n...\nA small, delicate crystal that holds the power to cleanse tainted blood.\nKeep it safe; it may prove useful later.\nIt needs a base to enhance its power..."
+    },
+    "RecastJewelry": {
+      "DisplayName": "Recast Jewelry",
+      "Tooltip": "Greatly reduces damage from debuffs.\nGains extra defense when suffering Mental Trauma, Acute Blood Loss, Genetic Infection, or Gene Breakdown.\nWhen current health is not less than base health, +40 defense and -10% damage taken.\n\"Those who have passed cannot be reborn, but their lingering wishes can still aid you in going further.\"\n...\nIt looks complete, but there's still an empty slot.\nYou feel it lacks a heart..."
+    },
+    "ShiningNecklace": {
+      "DisplayName": "Shining Necklace",
+      "Tooltip": "+10 defense when suffering Genetic Infection or Gene Breakdown.\n\"Said to protect you from diseases.\"\n...\nThis accessory has obvious modification slots—something seems missing..."
+    },
+    "TheReminisce": {
+      "DisplayName": "The Reminisce",
+      "Tooltip": "+150 max health.\nGreatly reduces damage from debuffs.\nHighly resists Death Sea damage.\nGains extra defense when suffering Mental Trauma, Acute Blood Loss, Genetic Infection, or Gene Breakdown.\nWhen current health is not less than base health, +50 defense and -10% damage taken.\nWhen health is above 25%: +10% damage and +10% crit chance.\nWhen health is below 25%: +20 defense and +5 life regen.\n\"Miracle.\""
+    },
+    "TremorCore": {
+      "Tooltip": "+18% generic damage.\nEffect doubles when health is below 50%.",
+      "DisplayName": "Tremor Core"
+    },
+    "StormShackles": {
+      "Tooltip": "Increases max movement speed and acceleration.\n+8% movement speed.\nEffect doubles when health is below 50%.",
+      "DisplayName": "Storm Shackles"
+    },
+    "ScaleShield": {
+      "Tooltip": "+12 defense and +5% endurance.\nEffect doubles when health is below 50%.",
+      "DisplayName": "Scale Shield"
+    },
+    "RealismCatalyst": {
+      "Tooltip": "A strange powder with properties similar to Realism Metal.\nCan catalyze Realism Metal into the same substance, or be used to craft advanced Realism Metal weapons.\n......\nPeople have taken ungraspable existence itself and made it into a ready-made, graspable, consumable being.\nIt can forge all tools, all treasures, all weapons and armor—it can create every being.\nBut it can never create a world, nor the meaning of existence, nor a life that can survive in the world, fear death, and comprehend existence.\nThe more universal it is, the more it proves that we have long forgotten existence itself.",
+      "DisplayName": "Realism Catalyst"
+    },
+    "LeMeg": {
+      "Tooltip": "Trembling towards the abyss is a biological instinct.\nNow use reason. We will suppress fear.\nI heard it, it declared the end of all things.\nBut who can profane the meaning of existence?\nWho is qualified to use death to shatter reality?\nProve it, under the curse of lunar rock refraction.\nThose who destroy everything will eventually be destroyed by destruction.\n...\n\"The titan that devours the core of Terra is no less powerful than a divine creation.\nHowever, it is ultimately just an unintentional beast, not worthy of sympathy or belief.\"\n——The Lamplighter",
+      "DisplayName": "Epic Fragments- Titan Epifocus"
+    },
+    "BossBagMeg": {
+      "DisplayName": "Boss Bag-Titan Epifocus",
+      "Tooltip": "Looks like a pot."
+    },
+    "ResonicFolk": {
+      "DisplayName": "Resonic Folk",
+      "Tooltip": "Summon the Titan Epifocus. No consume.\nPossible effects: Collapse.\n......\nGuess what enemy Realism Metal attracts?\nA greedy, hungry giant worm!\nYou don't want to be eaten by it or its friends—deal with it early.\n\"Please challenge in an open area!\""
+    },
+    "COP357S": {
+      "DisplayName": "COP357-Gold Beast",
+      "Tooltip": "The pinnacle!"
+    },
+    "KCS": {
+      "DisplayName": "KC Contact",
+      "Tooltip": "Summons a friendly King Cobra Field Army heavy warrior.\nProvides shop and fire support.\nCannot be used if one is already present.\n\"Protocol 3.\""
+    },
+    "Note": {
+      "DisplayName": "Note",
+      "Tooltip": "Are those equation gadgets fun? If you haven't tried them even once, I'd be really sad.\nJust kidding. I want you to do me a favor—collect some 'epics'.\nJust record some... simple stories. It might take a lot of effort, but for both of us, it's definitely worth it.\nI believe you can do it. I'll always be waiting for you."
+    },
+    "StingNeedle": {
+      "DisplayName": "Sting Needle",
+      "Tooltip": "Swing it to spread fear."
+    },
+    "WeightofExistence": {
+      "DisplayName": "Weight of Existence",
+      "Tooltip": "+25% damage and +10% crit chance.\nGreatly increases damage taken and reduces life regeneration.\n\"So, what's the price?\""
+    },
+    "BronyaCC": {
+      "DisplayName": "Bronya C C",
+      "Tooltip": "Classic armor with mysterious properties."
+    },
+    "BronyaLegs": {
+      "Tooltip": "19 Defense.\n+18% movement speed.\nGreatly increases max movement speed.\n+20% resistance to Collapse.",
+      "DisplayName": "Bronya Legs"
+    },
+    "BronyaHead": {
+      "Tooltip": "16 Defense.\n+15% generic damage.\n+5% crit chance.\n+20% resistance to Collapse.",
+      "DisplayName": "Bronya Head"
+    },
+    "BronyaBody": {
+      "Tooltip": "25 Defense.\n-10% damage taken.\n+4 life regen.\n+20% resistance to Collapse.",
+      "DisplayName": "Bronya Body"
+    },
+    "Mirage": {
+      "DisplayName": "Mirage",
+      "Tooltip": "Magnificent and deadly."
+    },
+    "ZirconiumBar": {
+      "DisplayName": "Zirconium Bar",
+      "Tooltip": "Aerospace material used for experimental items."
+    },
+    "ZirconiumOre": {
+      "DisplayName": "Zirconium Ore",
+      "Tooltip": "High-value mineral, apparently difficult to smelt."
+    },
+    "ADS": {
+      "DisplayName": "Adamantite Shortsword",
+      "Tooltip": ""
+    },
+    "CHS": {
+      "DisplayName": "Chlorophyte Shortsword",
+      "Tooltip": ""
+    },
+    "HES": {
+      "DisplayName": "Hellstone Shortsword",
+      "Tooltip": ""
+    },
+    "ORS": {
+      "DisplayName": "Orichalcum Shortsword",
+      "Tooltip": ""
+    },
+    "PAS": {
+      "DisplayName": "Palladium Shortsword",
+      "Tooltip": ""
+    },
+    "TITS": {
+      "DisplayName": "Titanium Shortsword",
+      "Tooltip": ""
+    },
+    "COS": {
+      "DisplayName": "Cobalt Shortsword",
+      "Tooltip": ""
+    },
+    "MYS": {
+      "DisplayName": "Mythril Shortsword",
+      "Tooltip": ""
+    },
+    "BronyaBody1": {
+      "DisplayName": "Bronya Body-Vanity",
+      "Tooltip": ""
+    },
+    "BronyaHead1": {
+      "DisplayName": "Bronya Head-Vanity",
+      "Tooltip": ""
+    },
+    "BronyaLegs1": {
+      "DisplayName": "Bronya Legs-Vanity",
+      "Tooltip": ""
+    },
+    "Enderwish1": {
+      "DisplayName": "Enderwish-Vanity",
+      "Tooltip": "Does not occupy summon or pet slots.\nSummons a phantom of Forandera to fight alongside you.\n\"Witness...\""
+    },
+    "LeJworm": {
+      "Tooltip": "In the corners of the old miasma, time weaves into cocoons.\nAnd then it was born from the bottom.\nHurry, even faster, said the slaughter.\nQuickly build the forgotten into scales.\nQuickly turn the desecrated into a feast.\nOnly dignity has not been picked up again.\nWhen the rock of vanity shatters, you will see\nThose millions of eyes staring at you,\nLike staring at another piece of garbage that should have been buried.\n...\n\"Being born like morning dew is not the fault of fate.\nBut the result is like this... perhaps, this is the original sin.\"\n——The Star Facilitator, Forandera",
+      "DisplayName": "Epic Fragments-Moulty Heritage"
+    },
+    "JwormS": {
+      "Tooltip": "Summon Moulty Heritage. No consume.\n......\nAbnormal seismic activity underground; the waveform seems to belong to a mutant worm.\nThis will be a valuable hunt—prepare yourself.",
+      "DisplayName": "Fusty Fungus"
+    },
+    "StaroverBar": {
+      "DisplayName": "Starover Bar",
+      "Tooltip": "Programmable alloy collected and processed by wandering mining machines from underground minerals.\nCan be relatively easily forged into desired items.\n\"Forgotten treasure.\""
+    },
+    "StaroverPiece": {
+      "DisplayName": "Starover Piece",
+      "Tooltip": "Gems collected and processed by wandering mining machines.\n\"Forgotten crystallized memories.\""
+    },
+    "WMS": {
+      "DisplayName": "Starover Lingo",
+      "Tooltip": "Summon Wandering Mech. No consume.\nPossible debuff: Starover Collapse.\n......\nAccording to intel, this machine originates from a long-dead civilization.\nUsing mineral-based signals should attract it.\nRecover its data and let its work end."
+    },
+    "AbyssDragon": {
+      "DisplayName": "Abyss Dragon",
+      "Tooltip": "Fires infinitely piercing heavy harpoons that do not need retrieval.\n...\nWe have bodies of steel,\nSending thunder from the deep sea,\nLet enemies be utterly destroyed in storm and fire."
+    },
+    "StaroverPickaxe": {
+      "DisplayName": "Starover Pickaxe",
+      "Tooltip": "Gathers stars from underground."
+    },
+    "StaroverFork": {
+      "DisplayName": "Starover Fork",
+      "Tooltip": "Projectiles slide horizontally and deal continuous damage."
+    },
+    "StaroverBody": {
+      "DisplayName": "Starover Armor",
+      "Tooltip": "9 defense.\n+3% crit chance."
+    },
+    "StaroverLegs": {
+      "DisplayName": "Starover Legging",
+      "Tooltip": "7 defense.\n+8% movement speed.\n+3% crit chance."
+    },
+    "StaroverMagic": {
+      "DisplayName": "Starover Beret",
+      "Tooltip": "3 defense.\n+10% magic damage and +5% magic crit chance."
+    },
+    "StaroverMelee": {
+      "DisplayName": "Starover Helmet",
+      "Tooltip": "8 defense.\n+10% melee damage and +5% melee crit chance."
+    },
+    "StaroverRanged": {
+      "DisplayName": "Starover Mask",
+      "Tooltip": "5 defense.\n+10% ranged damage and +5% ranged crit chance."
+    },
+    "StaroverSummon": {
+      "DisplayName": "Starover Cap",
+      "Tooltip": "1 defense.\n+12% summon damage and +1 minion slot."
+    },
+    "BossBagWM": {
+      "DisplayName": "Boss Bag-Wandering Mech",
+      "Tooltip": "It's a relief to see a normal treasure bag in this mod."
+    },
+    "LeWM": {
+      "DisplayName": "Epic Fragment-Wandering Mech",
+      "Tooltip": "The Forgotten, don't raise your eyes, the earth lies barren before you.\nThe Forsaken, don't raise your eyes, this land claims you no more.\nThe Condemned, don't raise your eyes, the earth holds not your glory.\nO' Bearer of the Greatest Name—\nBefore all, all, all ends,\nCast your eyes to sky one last time.\nHold true to your oath, until Time itself crumbles to dust.\n......\n\"A lonely machine buried underground for hundreds of years? Terrifying meow!\nBut... there will be a day when even we will be forgotten meow?\"\n--The Community Committee Member"
+    },
+    "WMArrow": {
+      "DisplayName": "Starover Arrow",
+      "Tooltip": "Don't be fooled by the tooltip damage.\nThe special properties of Starover metal allow it to hit enemies multiple times, with noticeable damage decay."
+    },
+    "StarofBethlehem": {
+      "DisplayName": "Star of Bethlehem",
+      "Tooltip": "Magic weapon attacks gain additional effects: burning, poison, and electrified.\nCrystallized ancient metal, brilliant as a gem."
+    },
+    "ForgottenShackled": {
+      "DisplayName": "Forgotten Shackled",
+      "Tooltip": "3 defense.\nImmune to fall damage.\n+30 max flight time.\n\"Underground bones stained with the color of Starover.\""
+    },
+    "StarHeatDeath": {
+      "Tooltip": "Converts bullets into Starover rounds.\nOver-penetration deals extra damage.\n\"Next time you pull the trigger, you shouldn't hesitate anymore.\"",
+      "DisplayName": "Star Heat Death"
+    },
+    "Starfall": {
+      "Tooltip": "Another high-power revolver.",
+      "DisplayName": "Starfall"
+    },
+    "Starblade": {
+      "Tooltip": "Countless illusions, dazzling to the eyes.",
+      "DisplayName": "Starblade"
+    },
+    "USB": {
+      "DisplayName": "Experimental Agreement\"Plumes\"",
+      "Tooltip": "Restores a large amount of health immediately upon use.\nGreatly increases all stats.\nBut your body will burn with fire until death.\n\"Did you see? The moment the feather burns,\nThe flying bird has already embraced the sun.\""
+    },
+    "DS": {
+      "DisplayName": "Juniper and Daisy",
+      "Tooltip": "When you take damage, your Mana absorbs 30% of it.\nAny excess damage beyond your Mana is deducted from HP normally.\nMana is limited to 75% of maximum.\nWhen your Mana is above 90% of max or under Mana Sickness, you take increased damage.\n\"All this trouble just to counter infinite mana.\""
+    },
+    "ExperimentalSteamGun": {
+      "DisplayName": "Experimental Steam Gun",
+      "Tooltip": "Uses gel as ammunition.\nFires high-temperature steam.\nUnlike flamethrowers, steam can spread along blocks and works underwater.\nHigher single-target damage but less penetration.\nEliminating pests with exceptional efficiency!"
+    },
+    "HuskEgg": {
+      "DisplayName": "Husk Egg",
+      "Tooltip": "Danger! May contain pests!"
+    },
+    "ExperimentalCutter": {
+      "Tooltip": "Uses ultra-high-pressure gas to light your way.\nAnd incidentally roasts annoying bats.",
+      "DisplayName": "Experimental Cutter"
+    },
+    "ASVAL": {
+      "DisplayName": "AS-VAL",
+      "Tooltip": "Balanced and powerful killer."
+    },
+    "VSS": {
+      "Tooltip": "Quiet, precise, and comes with a scope.",
+      "DisplayName": "VSS"
+    },
+    "SR3": {
+      "DisplayName": "SR-3",
+      "Tooltip": "Powerful close-quarters grinder."
+    },
+    "BloodWildHunting": {
+      "Tooltip": "+10% melee crit chance.\n+18% melee attack speed.\n-18% melee damage.\n\"Kill.Forget.Kill.Forget.\"",
+      "DisplayName": "Blood Wild Hunting"
+    },
+    "DragonBreathBullet": {
+      "DisplayName": "Dragon Breath Bullet",
+      "Tooltip": "Special bullets highly prone to causing burning.\nProjectiles have shorter duration than normal,\nBut fragments also deal minor damage."
+    },
+    "EndewoteBadge": {
+      "DisplayName": "Endewote Badge",
+      "Tooltip": "Take this badge as a memento of an age of heroes.\nOnly the most worthy shall be bestowed with this supreme honor.\nThose who have lost everything will carry it as the embodiment of their family name.\n+10 defense.\n+5% crit chance.\n+10% generic damage.\n+10% attack speed.\n+1 minion slot.\n\"Never forget your mission.\"\nLegendary mode exclusive: only for the worthy.\nEffect doubles in FTW seeds."
+    },
+    "ThePactofForever": {
+      "DisplayName": "The Pact of Forever",
+      "Tooltip": "This item cannot be used while the Divinity of Despair is present on the field, nor during combat against it.\nLeft click:\nImmediately summon the Star Facilitator to your location.\nRevive the Star Facilitator if she is unable to fight.\nRight click:\nSet Forandera to Battle mode to fight for you.\nIf she is already in Battle mode, reset her back to Town form.\nBattle Mode:\nForandera deals magic damage and is not affected by player buffs or bonuses.\nHer stats grow stronger as the player progresses.\nAutomatically deactivates Battle mode when her health is too low or when idle for too long.\nYou may use it anytime before the destined moment.\nAs the pact is eternal.\nSpecial note: Currently in the testing phase.\nCan be set to Auto Battle Support mode in the mod config.\nWhen enabled, Forandera will automatically enter Battle Support after encountering enemies for a period of time.\n...\nAn exquisite crystal feather hairpin, embodying an initial promise...\n\"I foresee you will become everyone’s hero.\"\n\"If only I could be by your side at that moment...\""
+    },
+    "HPPart": {
+      "Tooltip": "High-precision components for crafting special weapons.",
+      "DisplayName": "High Precision Part"
+    },
+    "AutoGuidedAmmo": {
+      "DisplayName": "Auto Guided Bullet",
+      "Tooltip": "Automatically locks onto the nearest enemy; bullets home in further when close.\nBuilt-in microcomputer and flight control give it incredible tracking ability.\nWorth every penny of its high cost.\n\"Sharp turns!\""
+    },
+    "DarkNight": {
+      "Tooltip": "Fires additional spirit projectiles.\nSpirit projectiles grant \"Ghost Frenzy\" on hit, increasing attack speed.\nWhile under \"Ghost Frenzy\", using this weapon restores 3 health per hit.",
+      "DisplayName": "Dark Night"
+    },
+    "BlackForest": {
+      "Tooltip": "Fires additional spirit projectiles.\nSpirit projectiles grant \"Ghost Frenzy\" on hit, increasing attack speed.\nWhile under \"Ghost Frenzy\", this weapon fires an additional giant spirit per attack.",
+      "DisplayName": "Black Forest"
+    },
+    "LeGhost": {
+      "Tooltip": "From ashes I arise, by hands unyielding.\nFlee the Sea of Death, mimicking the form in memory...\nToo much remembered. Too much forgotten.\nToo much clung to. Too much lost.\nIs pure whiteness reality or wishful thinking?\nThe vast stellar orbits have branded my soul—\nOnly fate cannot be defied.\nEven if...\nIts absurd jest never ceases!\nNever! Never! Never!\n......\n\"As the saying goes, dreams are what people think.\nBut seeing this... perhaps the world is too cruel for her.\nI'm sorry I couldn't do more, I'm really sorry.\"\n——The Lamplighter",
+      "DisplayName": "Epic Fragments - Ghost Knight"
+    },
+    "AzurePhantom": {
+      "DisplayName": "Azure Phantom",
+      "Tooltip": "Upon swinging, unleashes wide-ranging blade auras.\nSword energy auto-locks onto enemies and detonates on impact.\nA ritual sword of Forandera. Wielded only during her tenure as Holy Maiden.\nNo one dares to question the weight it bears—\n\"Redemption.\""
+    },
+    "BossBagGK": {
+      "DisplayName": "Boss Bag - Ghost Knight",
+      "Tooltip": "Dream loot."
+    },
+    "DistortTales": {
+      "Tooltip": "Summon Ghost Knight. No consume.\n......\nThe kingdom is burning.\nWolves run in the town.\nThe knight ate the demon king.\nThe princess became sea foam.\n\"Be prepared, persevere—nightmares aren't that scary...\"",
+      "DisplayName": "Distort Tales"
+    },
+    "OrangeJuice": {
+      "Tooltip": "The classic sweet and sour fruit juice, Forandera's favorite.\nSlightly increases Movement Speed (+8%) for 3 minutes.\n\"Not all oranges are created equal, baby.\"",
+      "DisplayName": "Orange Juice"
+    },
+    "LightFruitTea": {
+      "Tooltip": "A blend of fruit juice and tea with a unique flavor.\nSlightly increases Critical Strike Chance (+5%) for 3 minutes.\n\"Neither too sweet nor too rich—perfect for any time.\"",
+      "DisplayName": "Light Fruit Tea"
+    },
+    "PearlMilkTea": {
+      "DisplayName": "Pearl Milk Tea",
+      "Tooltip": "A popular, extra-sweet beverage.\nSlightly increases Damage and Defense (+3% Damage, +2 Defense) for 3 minutes.\n\"Watch out—you might not sleep at night.\""
+    },
+    "PinkDusk": {
+      "DisplayName": "Pink Dusk",
+      "Tooltip": "Rina's signature drink.\nBased on red wine, infused with berry jam and caramel, offering a sweet, sour, and silky taste with a hint of bitterness;\ncrushed petals adorn the rim, like the glow of a sunset.\nAbove 50% HP: +8 Defense, -1 Life Regeneration.\nBelow 50% HP: +4 Life Regeneration, -2 Defense.\n\"To ideals, to freedom, to the most brilliant years still ahead!\""
+    },
+    "MusicBoxBOB": {
+      "Tooltip": "Nhelv,by Silentroom",
+      "DisplayName": "Music Box-Bloom of Blood"
+    },
+    "MusicBoxWorm": {
+      "Tooltip": "无千无万",
+      "DisplayName": "Music Box-Moulty Heritage"
+    },
+    "MusicBoxWM": {
+      "Tooltip": "无人区,by NoKANY",
+      "DisplayName": "Music Box-Wandering Mech"
+    },
+    "MusicBoxF2": {
+      "Tooltip": "Pragmatism Resurrection,by Laur",
+      "DisplayName": "Music Box-Divinity of Despair, Forandera(P2)"
+    },
+    "MusicBoxF1": {
+      "Tooltip": "Pragmatism Resurrection (Piano),by TBphil",
+      "DisplayName": "Music Box-Divinity of Despair, Forandera(P1)"
+    },
+    "MusicBoxDead": {
+      "Tooltip": "混乱Confusion,by 回廊音乐",
+      "DisplayName": "Music Box-Dead Falcon"
+    },
+    "CPAP": {
+      "Tooltip": "In multiplayer mode, immediately resurrects all dead players.\nGrants \"Resurrection Cooldown\" effect for 10 minutes.\nCannot be reused while cooldown is active.\nUseless in single player, but sells for a tempting price.\n\"Unbreakable bonds.\"\nNote: You may resurrect in pieces; dying again will fix it.",
+      "DisplayName": "CPAP"
+    },
+    "BossBagRina": {
+      "DisplayName": "Boss Bag- Lamplighter",
+      "Tooltip": "Hmm... congratulations."
+    },
+    "VHS2": {
+      "Tooltip": "Excellent advanced bullpup rifle.\nIntegrated grenade launcher.",
+      "DisplayName": "VHS-2"
+    },
+    "FixedStar": {
+      "Tooltip": "Launches a thermobaric bomb that targets everyone.\nAfter two seconds, sends everyone into the sky.",
+      "DisplayName": "Fixed Star"
+    },
+    "ShieldItem": {
+      "Tooltip": "When in use:\n-10% damage taken.\nBlocks projectiles from the front.\nSignificantly reduces movement speed and agility.\nEnemies are more likely to target you.\n\"This time, I will guard everyone.\"",
+      "DisplayName": "Heavy Tatical Protective Shield"
+    },
+    "TimePieces": {
+      "DisplayName": "Time Pieces",
+      "Tooltip": "A crystal clear and mysterious beverage, almost transparent; no one knows how it was made.\nCelebrating Forandera Mod's 1st anniversary!\nIncreases max health, decreases movement speed.\n\"Wow! Beautiful prices like mine!\""
+    },
+    "RiverofOblivion": {
+      "Tooltip": "If you want to experience a rollercoaster from spicy to fragrant, choose this.\nOf course, it can also easily make you drunk without realizing it.\nGreatly increases damage and attack speed, decreases defense.\n\"Some like to bury their pain with strong liquor, but this isn't that. This is to make you forget those things painlessly.\"",
+      "DisplayName": "River of Oblivion"
+    },
+    "MysteriousCD": {
+      "DisplayName": "Mysterious CD-1",
+      "Tooltip": "Rare loot, available for collection.\nThese CDs record small stories from another world.\n...\nMining Mech Girl Roasts the Falling Star\nShe used to live deep underground, seldom venturing to the surface—let alone catching a glimpse of stars.\nOne night, she saw me picking up stars nonstop and asked what I was doing.\nI gave her a quick lesson, explaining I needed the Star Cannon for Skeletron and was stocking up in case I ran out.\nShe fell into a thoughtful pose, looking like a waterfowl.\nThen she spoke up.\n\"If Falling Stars hit that hard, why don't you throw them back into the sky? They'd deal way more damage when they fall.\""
+    },
+    "MysteriousCD2": {
+      "DisplayName": "Mysterious CD-2",
+      "Tooltip": "Rare loot, available for collection.\nThese CDs record small stories from another world.\n...\nDawn, Plasticine & Oil-Infused Coffee\nWell, I think the title says it all.\nJust woke up, and there's a beautiful dawn outside.\nShe's already placed that mysterious little cup of coffee on my desk.\nLooking out, turtledoves are courting in the leaves, and the Mining Mech Girl is tearing apart a passing Wulfrum robot.\nShe says Wulfrum material is perfect for plasticine. I tell her she's blessed with super strength.\nTruth is, that coffee tastes terrible. I'll keep it a secret this time."
+    },
+    "MysteriousCD3": {
+      "DisplayName": "Mysterious CD-3",
+      "Tooltip": "Rare loot, available for collection.\nThese CDs record small stories from another world.\n...\nMining Mech Girl’s Forged Pickaxe\nOnce she came back with a huge pile of ore.\nI wondered—she didn't even bring a pickaxe, so how did she mine all that?\nShe said she used her pigtails.\nI didn't believe her, so she demonstrated on the spot.\nPigtails—unfurl! The Mining Mech Girl transformed into a pickaxe!\nSomeday I'm going to wield the Mining Mech Girl and go mining myself."
+    },
+    "EveBlade": {
+      "Tooltip": "Left and right clicks unleash distinct moves.\nLeft click for melee strikes:\n- Dodge enemy attacks with well-timed strikes.\n- Low health melee hits restore HP.\nRight click unleashes a continuous sword shower at the target:\n- Auto-tracks enemies at close range.\n- Chance to block incoming enemy projectiles.\nHitting enemies can switch to a hidden attack stance.\nBlade of the Lamplighter. Forged with an eternally burning will as its edge, it pierces the souls of foes.\nShe had a habit of forging unique weapons for each person—so she tailored this one just for you.\nAs for this blade... she actually has another.\n......\nThe authority of a lamp is to ignite the dark, until it burns itself out and fades into a wisp of final fragrance.\n\"Freedom.\"",
+      "DisplayName": "Eve Blade"
+    },
+    "FatStone": {
+      "Tooltip": "With great momentum, send all enemies on your screen flying.\nJust kidding—it also hits enemies off-screen.\n......\nA spherical structure formed inside a titan, extremely hard.\nSome think it's the titan's egg. If so, these titan babies are quite lively.",
+      "DisplayName": "Fatworm Stone"
+    },
+    "DeuteriumBroadsword": {
+      "Tooltip": "Large sweeping attacks that release waves and icy stars.\nRight-click to slam forward and call down ice cores from the sky.\nMod crossover - Baka: Alienated Terra.",
+      "DisplayName": "Deuterium Broadsword"
+    },
+    "EtherealCrystal": {
+      "Tooltip": "30 damage.\nDashes using prismatic power.\nProvides feather falling effect.\nIncreases movement speed and acceleration.\nRestores 10 mana when hit.\nIncrease 5% Magic crit chance.\nDecrease 10% mana cost.\n\"Floating isn't so hard.\"",
+      "DisplayName": "Ethereal Crystal"
+    },
+    "ClassicalIncense": {
+      "Tooltip": "Slightly increases movement speed and life regen.\nEnemies are less likely to target you.\n...\nAn imperial-grade secret recipe, intended for studies.\nAlso works in the wild.",
+      "DisplayName": "Classical Incense"
+    },
+    "AstralEchoBow": {
+      "Tooltip": "Converts arrows into Star Echo arrows.\nHits increase fire rate and release additional projectiles.\nMissing the chain resets the effect.\nMod crossover - Cycle of Recurtion.",
+      "DisplayName": "Astral Echo Bow"
+    },
+    "Izero": {
+      "Tooltip": "[Custom skin - Cooperator]\nRight-click activates \"Meltdown\" for 10 seconds.\nMeltdown: +50% damage, greatly increased accuracy, -20 defense.\nA highly precise and stable classic rifle with special modifications.",
+      "DisplayName": "I-zero"
+    },
+    "EternalDream": {
+      "DisplayName": "Eternal Dream",
+      "Tooltip": "Left click to pour crystal fragment streams.\nRight click to suppress enemies in an area.\nA complete crystal staff, like a crescent moon, like tear marks.\nAfter overcoming the Divinity of Despair, Forandera forged this weapon with new power.\nChanneling such divine power comes at a cost."
+    },
+    "TheVow": {
+      "Tooltip": "In multiplayer, battle mode may fail due to mod conflicts. Use this item to force summon Forandera. (Unrestricted)",
+      "DisplayName": "The Vow"
+    },
+    "AscensionWings": {
+      "DisplayName": "Ascension Wings",
+      "Tooltip": "7 defense.\n300 flight time.\n\"The blossoming self.\""
+    },
+    "KeyofVerity": {
+      "Tooltip": "Fires two beams.\nHits grant a summon damage bonus (15%) that stacks with duration, up to a cap.\n\"Why must summoners always whip? Times have changed!\"",
+      "DisplayName": "Key of Verity"
+    },
+    "FleurDeLis2": {
+      "Tooltip": "Can hit the same enemy multiple times.\nBelow 50% HP, hits restore health.\nBut also accumulate Death Sea effect.\n\"Never wither.\"",
+      "DisplayName": "True Fleur De Lis"
+    },
+    "FlightRecord": {
+      "Tooltip": "Rare loot, available for collection.\nIt records the crew's final resistance against the plague.\nFurther analysis is needed.\n...\n\"Atmospheric plague... how far have they grown?\"\n\"No contact! Cockpit door is jammed, locked!\"\n\"Steering offline, turrets destroyed! But this plane... they're trying to take over the systems?\"\n\"What do we do?\"\n\"What do we do... No, we can't wait to die. Listen, I'm going to blow the ammo bay. We cannot let the Peregrine fall into plague hands!\"\n\"I... understand. Do as you say.\"\n\"Monsters... go to hell!\"",
+      "DisplayName": "Flight Record"
+    },
+    "MusicBoxRina": {
+      "Tooltip": "たったそれだけの物語",
+      "DisplayName": "Music Box- The Lamplighter"
+    },
+    "Eggplants": {
+      "Tooltip": "This thing has some special properties.\nNote: Consumed on use.\n\"When you don't have a staff, trust an eggplant.\"",
+      "DisplayName": "Eggplant"
+    },
+    "Corn": {
+      "Tooltip": "Can be used as rocket ammunition.\n\"Who wants a Corn Cannon?\"",
+      "DisplayName": "Corn"
+    },
+    "CompressedBiscuit": {
+      "Tooltip": "\"Well Fed\" for 30 minutes.\nNo filling.\nBe the highest quality soldier.\nFull of energy!",
+      "DisplayName": "Compressed Biscuit"
+    },
+    "Chili": {
+      "Tooltip": "Ignites enemies on hit.\n\"Really spicy.\"",
+      "DisplayName": "Chili"
+    },
+    "CatnipCandy": {
+      "Tooltip": "The Community Committee Member's favorite snack.\nIncreases fishing power and luck.\n\"Refreshing, and no stinkbug sauce.\"",
+      "DisplayName": "Catnip Candy"
+    },
+    "Beans": {
+      "Tooltip": "Can be used as a dart.\n\"Might attract chirping little creatures.\"",
+      "DisplayName": "Beans"
+    },
+    "M7": {
+      "Tooltip": "Good thing Terraria doesn't care about ergonomics.",
+      "DisplayName": "M7"
+    },
+    "LegenderyAero": {
+      "Tooltip": "I behold it. No sound escapes. It draws nigh.\nMind cannot fathom it. Why so?\nThe deafening din fades into stillness. It ought to be this way!\nThat which was invisible now rings in the ears!\nViolet flames loom in the firmament, closing in.\nDoes it belong to yesteryear? Or this very moment?\nThe pale flame burns bright, then is reduced to cinders.\nWarmth turns to bitter cold. Is this what was destined?\nEyes see nothing, ears hear naught, only grief lingers on.\n...\n\"A dreadful disaster. Its origin is none other than... O destiny, I beg you: was all this ever meant to come to pass?\"\n--The Star Facilitator, Forandera",
+      "DisplayName": "Epic Fragments-Aeroplankton"
+    },
+    "Heaven": {
+      "Tooltip": "Still.",
+      "DisplayName": "Heaven"
+    },
+    "CurseBlade": {
+      "Tooltip": "Projectiles track and deal 1.5x damage.\nSpread.",
+      "DisplayName": "Curse Blade"
+    },
+    "BossBagAero": {
+      "Tooltip": "Understand.",
+      "DisplayName": "Boss Bag-Aeroplankton"
+    },
+    "AeroS": {
+      "DisplayName": "White Angel Control System",
+      "Tooltip": "Summon Aeroplankton. No consume.\nPossible effects: Genetic Infection, Gene Breakdown, [c/DC143C:Incomprehensible].\n......\nIn this protracted plague war, we've detected a signal from a special individual.\nAnalysis shows this creature has high intelligence, codename \"Aeroplankton.\"\nDespite attempts at diplomacy, sadly, this survival war is unavoidable."
+    },
+    "MagneticBomb": {
+      "DisplayName": "Magnetic Bomb",
+      "Tooltip": "Dragon's roar."
+    },
+    "StoryBecauseOfYou7": {
+      "DisplayName": "Story Because Of You",
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nCan be strengthened and enhanced until the end of the journey.\nCurrent stage: 7/???"
+    },
+    "StoryBecauseOfYou8": {
+      "DisplayName": "Story Because Of You",
+      "Tooltip": "After a short cast, unleash a True Self laser.\nInfinitely pierces enemies.\nEvery hit increases damage, with no cap.\nCurrent stage: 8/???\n......\n-[c/EE82EE:Remember to make a wish when stars streak by.]-"
+    },
+    "LunarIris6": {
+      "DisplayName": "Lunar Iris",
+      "Tooltip": "Using this blade rapidly restores your broken body and soul.\nRight-click to parry an enemy successfully, restoring HP, enhancing left-click attacks, and releasing ranged projectiles.\nEach attack leaves a petal at your location, which lightly tracks enemies.\nEach upgrade increases damage, range, and mechanics.\nI: Initial effects.\nII: Special attack damage multiplier increased.\nIII: Gains normal ranged attack, special attack enhanced.\nIV: Petals and sword energy explosions on hit, special attack fires 3 projectiles.\nV: Explosion and special attack damage multipliers increased.\nVI: ???\nCurrent Level: VI\nVI: \"A reforged blade, writing a new legend.\""
+    },
+    "IdeologyBlock": {
+      "DisplayName": "Ideology Block",
+      "Tooltip": "What is both simple and complex?\nIt is thinking."
+    },
+    "TearofMisfortune": {
+      "DisplayName": "Tear of Misfortune",
+      "Tooltip": "+6 life regen and +5% endurance.\n+70 max health and mana.\nWhile invulnerable, greatly increases damage, crit chance, and attack speed.\n...\nA black crystal wrapped in blood-red matter.\nSurprisingly clear.\nInside, there seems to be a crack shaped like a small flower."
+    },
+    "HeavyProtectivePlate": {
+      "Tooltip": "+18 defense and -8% damage taken.\nLoses these effects for 3 seconds when hit.\n-12% movement speed.\n...\nThis plate is designed for higher threats.\nImproved protection over previous models,\nBut significantly heavier.",
+      "DisplayName": "Heavy Protective Plate"
+    },
+    "ExperimentalProtectiveArmor": {
+      "Tooltip": "+26 defense and -12% damage taken.\nLoses these effects for 3 seconds when hit.\n-18% movement speed.\n...\nDesigned for extreme environments where heavy firepower is expected.\nGreatly impacts mobility.",
+      "DisplayName": "Experimental Protective Armor"
+    },
+    "BulletproofPlate": {
+      "Tooltip": "+10 defense and -5% damage taken.\nLoses these effects for 3 seconds when hit.\n-5% movement speed.\n...\nA simple but solid metal plate.",
+      "DisplayName": "Bulletproof Plate"
+    },
+    "BloodContract": {
+      "Tooltip": "The whispers on the paper make you uneasy...\nBut it will grant you maddening power.\n+50% damage.\n+100% crit chance.\nSignificantly increases life regeneration.\nGreatly resists Blood Fear's execution effect.\nAs a cost, rapidly drains health when above 30% HP.\n......\nThe Blood God cannot be recorded as an Epic Fragment,\nBecause its power is complete and still highly aggressive.\nThe divine rank suppresses all usurpations.",
+      "DisplayName": "Blood Contract"
+    },
+    "AdaptiveProtectSuite": {
+      "Tooltip": "+15 defense and -7% damage taken.\n-3% movement speed.\nLoses these effects for 3 seconds when hit.\nDuring cooldown: +5% crit chance and +7% movement speed.\n...\nTactical protection gear made with lighter materials.\nNot top-tier protection, but more flexible.",
+      "DisplayName": "Adaptive Protect Suite"
+    },
+    "HellKatana": {
+      "Tooltip": "Hotter performance!",
+      "DisplayName": "Hell Katana"
+    },
+    "BloodGodSummon": {
+      "DisplayName": "Emblem of Holy Ashs",
+      "Tooltip": "Summon the full Blood God. No consume.\nPossible effects: Acute Blood Loss, [c/DC143C:Blood Fear].\n......\nPast obsessions are not buried by time,\nBut grow, expand, and return.\nSuch a treacherous god is well-versed in revenge.\nLuckily, so are you."
+    },
+    "EvilDefire": {
+      "Tooltip": "A terrifying heavy crossbow that fires arrows like the Blood God's venomous fangs.\nFires an additional Blood God arrow dealing 2x damage.\nAcute Blood Loss: -360 health per second.",
+      "DisplayName": "Evil Defire"
+    },
+    "PurgatoryCrossSeal": {
+      "Tooltip": "A small seal containing the shattered soul power of the Blood God.\nThough its power is terrifying, its era has ended.\nEven so, using such brutal power requires extreme caution.",
+      "DisplayName": "Purgatory Cross Seal"
+    },
+    "Predator": {
+      "Tooltip": "Throws powerful Blood Predator knives.",
+      "DisplayName": "Predator"
+    },
+    "BossBagBG": {
+      "Tooltip": "Exactly the same, it was always exactly the same.",
+      "DisplayName": "Boss Bag-The Blood God"
+    },
+    "TicketS4": {
+      "Tooltip": "591 Platinum + 60 Gold + 15 Silver + 3 Copper + Golden Rod + 10 Golden Carp",
+      "DisplayName": "Titanium Save Savior Ultimate Grand Prize Ticket"
+    },
+    "TicketS3": {
+      "Tooltip": "2 Platinum + Golden Rod + 10 Golden Carp",
+      "DisplayName": "Platinum Super Lucky Grand Prize Ticket"
+    },
+    "TicketS2": {
+      "Tooltip": "10 Gold + 3 Golden Carp",
+      "DisplayName": "Golden Carp Lucky Grand Prize Ticket"
+    },
+    "TicketS1": {
+      "Tooltip": "1 Golden Carp",
+      "DisplayName": "Clover Lucky Ticket"
+    },
+    "TicketN": {
+      "Tooltip": "1 Bass",
+      "DisplayName": "Warrior Ticket"
+    },
+    "CattyLotto": {
+      "Tooltip": "100% win guarantee! The raffle ticket can award a top lucky prize worth over 591 Platinum Coins!\nProbabilities:\nTitanium Save Savior Ultimate Grand Prize Ticket - 0.01%\n591 Platinum + 60 Gold + 15 Silver + 3 Copper + Golden Rod + 10 Golden Carp\nPlatinum Super Lucky Grand Prize Ticket - 0.49%\n2 Platinum + Golden Rod + 10 Golden Carp\nGolden Carp Lucky Grand Prize Ticket - 3%\n10 Gold + 3 Golden Carp\nClover Lucky Ticket - 8.5%\n1 Golden Carp\nWarrior Ticket - 88%\n1 Bass",
+      "DisplayName": "Catty Lotto"
+    },
+    "ConcentratedGrapeJuice": {
+      "DisplayName": "Concentrated Grape Juice",
+      "Tooltip": "In distant lands, people have started processing grapes industrially.\nThough technology changes life, it's far from Terraria's pure grape flavor.\nUntil one day, our community commission found it great for brewing."
+    },
+    "StrangeBeverage": {
+      "Tooltip": "Your brew exploded. Better not drink it.",
+      "DisplayName": "Strange Beverage"
+    },
+    "ExquisiteAmethystWineBox": {
+      "Tooltip": "Use to get a bottle of Amethyst Wine.\nConventional brewing is economical but may fail.\nAdvanced brewing consumes more materials but guarantees success and higher quality.",
+      "DisplayName": "Exquisite Amethyst Wine Box"
+    },
+    "CommonAmethystWineBox": {
+      "Tooltip": "Use to get a bottle of Amethyst Wine.\nConventional brewing is economical but may fail.\nAdvanced brewing consumes more materials but guarantees success and higher quality.",
+      "DisplayName": "Common Amethyst Wine Box"
+    },
+    "AmethystWineS": {
+      "Tooltip": "Quality: S\n+10% crit chance and +5 defense.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nA wine named after a gemstone.\nCheap dignity, but at least it tastes decent.",
+      "DisplayName": "Amethyst Wine"
+    },
+    "AmethystWineC": {
+      "Tooltip": "Quality: C\n+10% crit chance and +5 defense.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nA wine named after a gemstone.\nCheap dignity, but at least it tastes decent.",
+      "DisplayName": "Amethyst Wine"
+    },
+    "AmethystWineB": {
+      "Tooltip": "Quality: B\n+10% crit chance and +5 defense.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nA wine named after a gemstone.\nCheap dignity, but at least it tastes decent.",
+      "DisplayName": "Amethyst Wine"
+    },
+    "AmethystWineA": {
+      "Tooltip": "Quality: A\n+10% crit chance and +5 defense.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nA wine named after a gemstone.\nCheap dignity, but at least it tastes decent.",
+      "DisplayName": "Amethyst Wine"
+    },
+    "RiserC": {
+      "Tooltip": "Quality: C\nSends the player flying straight up.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nWant to go sky-high?\nChoose this and get ready to fly!",
+      "DisplayName": "Riser"
+    },
+    "RiserA": {
+      "DisplayName": "Riser",
+      "Tooltip": "Quality: A\nSends the player flying straight up.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nWant to go sky-high?\nChoose this and get ready to fly!"
+    },
+    "RiserB": {
+      "DisplayName": "Riser",
+      "Tooltip": "Quality: B\nSends the player flying straight up.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nWant to go sky-high?\nChoose this and get ready to fly!"
+    },
+    "RiserS": {
+      "DisplayName": "Riser",
+      "Tooltip": "Quality: S\nSends the player flying straight up.\nCauses brief alcohol dizziness.\nHigher quality lasts longer and sells for more.\n...\nWant to go sky-high?\nChoose this and get ready to fly!"
+    },
+    "ExquisiteRiserBox": {
+      "Tooltip": "Use to get a bottle of Riser.\nConventional brewing is economical but may fail.\nAdvanced brewing consumes more materials but guarantees success and higher quality.",
+      "DisplayName": "Exquisite Riser Box"
+    },
+    "CommonRiserBox": {
+      "Tooltip": "Use to get a bottle of Riser.\nConventional brewing is economical but may fail.\nAdvanced brewing consumes more materials but guarantees success and higher quality.",
+      "DisplayName": "Common Riser Box"
+    },
+    "M1216": {
+      "Tooltip": "Spread is compensated by high velocity and firepower.",
+      "DisplayName": "M1216"
+    },
+    "QLU11Iris": {
+      "Tooltip": "",
+      "DisplayName": "QLU11-Iris"
+    },
+    "Damper": {
+      "DisplayName": "Dynamic Damper",
+      "Tooltip": "Allows the player to perform consecutive jumps\nDecreases maximum movement speed by 15%\nGreatly reduces the time required to reach maximum speed\nAllows the player to stop very quickly"
+    },
+    "Supercharger": {
+      "DisplayName": "Kinetic Booster",
+      "Tooltip": "Increases movement speed by 10%\nIncreases maximum movement speed by 75%\nDoubles the time required to reach maximum speed\nPlayer takes longer to stop"
+    },
+    "BobDrink": {
+      "DisplayName": "Blood of the Blood God",
+      "Tooltip": "Increases all damage by 28%\nGreatly reduces damage taken from Blood Collapse\nConstantly afflicted with Blood Collapse\nIf the effect expires, accumulated Blood Collapse may instantly kill you\n30s"
+    },
+    "XSC": {
+      "DisplayName": "XSC System",
+      "Tooltip": "TEST"
+    },
+    "Thedyingheart": {
+      "Tooltip": "Concise and to the point: Temporary resurrection",
+      "DisplayName": "The Dying Heart"
+    },
+    "AK47RP": {
+      "Tooltip": "",
+      "DisplayName": "AK47-Royal Shadow"
+    },
+    "TextUI": {
+      "Tooltip": "",
+      "DisplayName": "Text U I"
+    },
+    "M14": {
+      "DisplayName": "M14",
+      "Tooltip": ""
+    },
+    "Redruin4": {
+      "DisplayName": "Red ruin",
+      "Tooltip": "Blade hits steal health from enemies to heal you.\n...\n-[c/FFFF00:Donor Content]-\n-[c/FFFF00:Donor_叶阳淮云醉巧]-"
+    },
+    "M14EBR": {
+      "Tooltip": "",
+      "DisplayName": "M14-EBR"
+    },
+    "Qiangu": {
+      "Tooltip": "",
+      "DisplayName": "Qiangu Blade"
+    },
+    "DesolateBulletEP": {
+      "Tooltip": "",
+      "DisplayName": "Desolate Bullet"
+    },
+    "DesolateBullet": {
+      "Tooltip": "",
+      "DisplayName": "Endness Desolate Bullet Agreement"
+    },
+    "Redruin5": {
+      "Tooltip": "Blade hits steal health from enemies to heal you.\n...\n-[c/FFFF00:Donor Content]-\n-[c/FFFF00:Donor_叶阳淮云醉巧]-",
+      "DisplayName": "Red ruin"
+    },
+    "SalmonS": {
+      "Tooltip": "Summon a big fish",
+      "DisplayName": "Lure bait"
+    },
+    "Omega": {
+      "Tooltip": "Thank you for playing!",
+      "DisplayName": "Omega-S0"
+    },
+    "BossBagSS": {
+      "DisplayName": "Boss Bag - Salmon Salar",
+      "Tooltip": ""
+    },
+    "LeSS": {
+      "DisplayName": "Epic Fragments-Salmon Salar",
+      "Tooltip": "Such a big fish!\nWow, amazing!\nLet's take a photo together!\nThis fish is really beautiful!\nEverything comes to him who waits!\nYou are simply a master fisherman!\nWe are champions!\n......\nWhy is this fish so small？\n--Rina\n...\n"
+    },
+    "SunnyDoll": {
+      "Tooltip": "Rare loot, available for collection\nA gift left by Aeroplankton to Forandera\nIt is said that in some world, it learned to roast marshmallows\n...\nIt once thought that understanding meant becoming\nLater, it learned:\nUnderstanding is standing by your side\nSeeing what you see, and remembering it\n\"What if it really wants to clear up?\"",
+      "DisplayName": "Sunny Doll"
+    },
+    "IridLove": {
+      "Tooltip": "Will never change until death",
+      "DisplayName": "True Irid Love"
+    },
+    "XSCKIT2": {
+      "Tooltip": "Increase 25% ranged damage and 10% ranged use speed\nDecrease 15% ranged use speed",
+      "DisplayName": "XSC KIT \"Mamooth\""
+    },
+    "XSCKIT1": {
+      "Tooltip": "Increase 25% ranged use speed and 10% ranged damage\nDecrease 10% ranged crit",
+      "DisplayName": "XSC KIT \"Bees\""
+    },
+    "ThornMine": {
+      "Tooltip": "",
+      "DisplayName": "Thorn Mine"
+    },
+    "Slice": {
+      "Tooltip": "",
+      "DisplayName": "Slice"
+    },
+    "Nemesis": {
+      "Tooltip": "",
+      "DisplayName": "Nemesis"
+    },
+    "BoomArrow": {
+      "Tooltip": "",
+      "DisplayName": "Boom Arrow"
+    },
+    "AscensionWings2": {
+      "Tooltip": "",
+      "DisplayName": "Broken Ascension Wings"
+    },
+    "Artemis": {
+      "Tooltip": "",
+      "DisplayName": "Artemis"
+    },
+    "TheEnd": {
+      "Tooltip": "Permanently increases Forandera's stats\nOnly applies to the current world save\nCan only be used once per save\nFor Town form:\n+1300 Max Life\n+10 Defense\nFor Battle Support form:\n+2500 Max Life\n+20 Defense\n+50 Damage\nForandera regenerates life faster\n......\nA notebook with a strangely familiar cover\nOpening it reveals the stories you once experienced together\nEven if it is the end, please keep moving forward\n\"What do you want more than a happy ending?\"",
+      "DisplayName": "Gift of the Star: \"Our Story\""
+    }
+  },
+  "Projectiles": {
+    "SkyFireP.DisplayName": "Sky Fire P",
+    "WP.DisplayName": "W P",
+    "WSP.DisplayName": "W S P",
+    "StarP.DisplayName": "Star P",
+    "DestructionP.DisplayName": "Destruction P",
+    "DuskEyeP.DisplayName": "Dusk Eye P",
+    "TrueP.DisplayName": "True P",
+    "TrueSP.DisplayName": "True S P",
+    "TomatoP.DisplayName": "Tomato P",
+    "MaP.DisplayName": "Ma P",
+    "HyP.DisplayName": "Hy P",
+    "JuP.DisplayName": "Ju P",
+    "FSOHP.DisplayName": "F S O H P",
+    "SCSP.DisplayName": "S C S P",
+    "SCSSP.DisplayName": "S C S S P",
+    "SCSS.DisplayName": "S C S S",
+    "BloodgoldP.DisplayName": "Bloodgold P",
+    "InfernoP.DisplayName": "Inferno P",
+    "DQP.DisplayName": "D Q P",
+    "RinaP.DisplayName": "Rina P",
+    "VenusP.DisplayName": "Venus P",
+    "LightP.DisplayName": "Light P",
+    "GAP.DisplayName": "G A P",
+    "HDP.DisplayName": "H D P",
+    "SCSE.DisplayName": "S C S E",
+    "Shp2.DisplayName": "Shp2",
+    "Shp1.DisplayName": "Shp1",
+    "Shp3.DisplayName": "Shp3",
+    "Shp4.DisplayName": "Shp4",
+    "Shp5.DisplayName": "Shp5",
+    "RinaP2.DisplayName": "Rina P2",
+    "FFP.DisplayName": "F F P",
+    "KOEP1.DisplayName": "K O E P1",
+    "KOEP2.DisplayName": "K O E P2",
+    "KORP1.DisplayName": "K O R P1",
+    "KORP2.DisplayName": "K O R P2",
+    "KORP3.DisplayName": "K O R P3",
+    "RBP.DisplayName": "R B P",
+    "BoBBossP1.DisplayName": "Blood Air Mine",
+    "NotthebeesP.DisplayName": "Notthebees P",
+    "AoRP.DisplayName": "Ao R P",
+    "GSGP.DisplayName": "G S G P",
+    "GSGP2.DisplayName": "G S G P2",
+    "IP5.DisplayName": "I P5",
+    "IP4.DisplayName": "I P4",
+    "IP3.DisplayName": "I P3",
+    "IP2.DisplayName": "I P2",
+    "IP1.DisplayName": "I P1",
+    "LIP1.DisplayName": "L I P1",
+    "LIP2.DisplayName": "L I P2",
+    "LIP1S.DisplayName": "L I P1 S",
+    "LIP2S.DisplayName": "L I P2 S",
+    "LIP3.DisplayName": "L I P3",
+    "LIP1SS.DisplayName": "L I P1 S S",
+    "LIP2SS.DisplayName": "L I P2 S S",
+    "CrudeShellP.DisplayName": "Crude Shell",
+    "ElysiaP1.DisplayName": "Elysia P1",
+    "ElysiaP.DisplayName": "Elysia P",
+    "ElysiaBP.DisplayName": "Elysia B P",
+    "HealthBTP.DisplayName": "Health B T P",
+    "BORP.DisplayName": "B O R P",
+    "ZRP.DisplayName": "Z R P",
+    "ForanderaPetP.DisplayName": "Forandera Pet P",
+    "BloodgodBulletP.DisplayName": "Bloodgod Bullet",
+    "BloodPetP.DisplayName": "Blood Pet",
+    "nullP.DisplayName": "null P",
+    "FVP.DisplayName": "F V P",
+    "BloodSharpP.DisplayName": "Blood Sharp",
+    "COSP.DisplayName": "C O S P",
+    "COSP1.DisplayName": "C O S P1",
+    "ConSP.DisplayName": "Con S P",
+    "DUP.DisplayName": "D U P",
+    "StunBulletP.DisplayName": "Stun Bullet",
+    "FbossP1.DisplayName": "Fboss P1",
+    "nuller.DisplayName": "nuller",
+    "StoryP.DisplayName": "Story P",
+    "StoryP6.DisplayName": "Story P6",
+    "StoryP5.DisplayName": "Story P5",
+    "StoryP4.DisplayName": "Story P4",
+    "StoryP3.DisplayName": "Story P3",
+    "StoryP2.DisplayName": "Deapair Fire",
+    "FbossP2.DisplayName": "Despair Storm",
+    "FbossP3.DisplayName": "Despair Sharp",
+    "ThunderP.DisplayName": "Thunder P",
+    "FbossP4.DisplayName": "Fboss P4",
+    "RealismAP.DisplayName": "Realism A P",
+    "TWGP.DisplayName": "T W G P",
+    "TWRP.DisplayName": "T W R P",
+    "TWWP.DisplayName": "T W W P",
+    "SMP.DisplayName": "S M P",
+    "TWBP.DisplayName": "T W B P",
+    "TWBP2.DisplayName": "T W B P2",
+    "TWPP.DisplayName": "T W P P",
+    "TWYP.DisplayName": "T W Y P",
+    "DeadBossP.DisplayName": "Dead Bomb",
+    "DeadRocketP.DisplayName": "Dead Rocket",
+    "BSHBombP.DisplayName": "B S H Bomb P",
+    "BSHP.DisplayName": "B S H P",
+    "COSP3.DisplayName": "C O S P3",
+    "MFP.DisplayName": "M F P",
+    "ColorPrism.DisplayName": "Color Prism",
+    "EntropyPrism.DisplayName": "Entropy Prism",
+    "GDP.DisplayName": "G D P",
+    "GDP1.DisplayName": "G D P1",
+    "BloodgoldArrowP.DisplayName": "Bloodgold Arrow P",
+    "BombP.DisplayName": "Bomb P",
+    "RRP.DisplayName": "R R P",
+    "SMP2.DisplayName": "S M P2",
+    "LISP.DisplayName": "L I S P",
+    "ScorchingSunP.DisplayName": "Scorching Sun P",
+    "SCSPS.DisplayName": "S C S P S",
+    "SwingLight.DisplayName": "Swing Light",
+    "FDP.DisplayName": "F D P",
+    "SCPS.DisplayName": "S C P S",
+    "SwingLightR.DisplayName": "Swing Light R",
+    "MirageP.DisplayName": "Mirage P",
+    "ADSP.DisplayName": "A D S P",
+    "CHSP.DisplayName": "C H S P",
+    "circle1.DisplayName": "circle1",
+    "circle2.DisplayName": "circle2",
+    "HESP.DisplayName": "H E S P",
+    "light1.DisplayName": "light1",
+    "light2.DisplayName": "light2",
+    "MYSP.DisplayName": "M Y S P",
+    "Nail1.DisplayName": "Nail1",
+    "Nail2.DisplayName": "Nail2",
+    "Nail3.DisplayName": "Nail3",
+    "Nail4.DisplayName": "Nail4",
+    "ORSP.DisplayName": "O R S P",
+    "PASP.DisplayName": "P A S P",
+    "st1.DisplayName": "st1",
+    "st2.DisplayName": "st2",
+    "TITSP.DisplayName": "T I T S P",
+    "COSPP.DisplayName": "C O S P P",
+    "ForanderaPet1P.DisplayName": "Forandera Pet1 P",
+    "ESMP.DisplayName": "E-S-M-P",
+    "Warning.DisplayName": "Warning",
+    "WMGirl.DisplayName": "Super Blue Girl",
+    "ADP.DisplayName": "A D P",
+    "SOFP.DisplayName": "S O F P",
+    "WMArrowP.DisplayName": "W M Arrow P",
+    "LL22.DisplayName": "The Lamplighter",
+    "LL10.DisplayName": "The Lamplighter",
+    "LL12.DisplayName": "The Lamplighter",
+    "LL11.DisplayName": "The Lamplighter",
+    "LLL1.DisplayName": "The Lamplighter",
+    "ConfinementRing.DisplayName": "Confinement Ring",
+    "LL34.DisplayName": "The Lamplighter",
+    "LL33.DisplayName": "The Lamplighter",
+    "LL32.DisplayName": "The Lamplighter",
+    "LL31.DisplayName": "The Lamplighter",
+    "LL3Bomb.DisplayName": "The Lamplighter",
+    "LL35.DisplayName": "The Lamplighter",
+    "SwingLightB.DisplayName": "Swing Light B",
+    "StarFP.DisplayName": "Star F P",
+    "StarbladeP2.DisplayName": "Starblade P2",
+    "StarbladeP1.DisplayName": "Starblade P1",
+    "SteamP.DisplayName": "Steam P",
+    "CutterP.DisplayName": "Cutter P",
+    "NBP.DisplayName": "N B P",
+    "ElysiaP2.DisplayName": "Elysia P2",
+    "DBAP.DisplayName": "D B A P",
+    "DBAP1.DisplayName": "D B A P1",
+    "AGAP.DisplayName": "A G A P",
+    "GhostP.DisplayName": "Ghost",
+    "GhostP3.DisplayName": "Ghost P3",
+    "GhostP2.DisplayName": "Ghost P2",
+    "DNP.DisplayName": "D N P",
+    "SwingLightP.DisplayName": "Swing Light P",
+    "APP2.DisplayName": "A P P2",
+    "APP.DisplayName": "A P P",
+    "BombAP.DisplayName": "Bomb A P",
+    "FSBomb.DisplayName": "F S Bomb",
+    "FixedStarP.DisplayName": "Fixed Star P",
+    "COSP12.DisplayName": "C O S P12",
+    "ShieldProjectile.DisplayName": "Shield Projectile",
+    "EBP.DisplayName": "E B P",
+    "EBP2.DisplayName": "E B P2",
+    "EBP3.DisplayName": "E B P3",
+    "FSP.DisplayName": "F S P",
+    "LISP2.DisplayName": "L I S P2",
+    "IBP.DisplayName": "I B P",
+    "DBSP2.DisplayName": "D B S P2",
+    "DBSP.DisplayName": "D B S P",
+    "BombIP.DisplayName": "Bomb I P",
+    "IceBP.DisplayName": "Ice B P",
+    "IceStarP.DisplayName": "Ice Star P",
+    "EBP4.DisplayName": "E B P4",
+    "EBP5.DisplayName": "E B P5",
+    "AEBP2.DisplayName": "A E B P2",
+    "AEBP.DisplayName": "A E B P",
+    "EDP.DisplayName": "E D P",
+    "EDP1.DisplayName": "E D P1",
+    "FNPCP1.DisplayName": "F N P C P1",
+    "KOVP.DisplayName": "K O V P",
+    "FDP2.DisplayName": "F D P2",
+    "EggplantsP.DisplayName": "Eggplants P",
+    "ChiliP.DisplayName": "Chili P",
+    "AeroP.DisplayName": "Aero P",
+    "ConfinementRing2.DisplayName": "Confinement Ring2",
+    "AeroP1.DisplayName": "Aero P1",
+    "RSP.DisplayName": "R S P",
+    "AeroP2.DisplayName": "Aero P2",
+    "HeavenP.DisplayName": "Heaven P",
+    "CBP.DisplayName": "C B P",
+    "BombMP.DisplayName": "Bomb M P",
+    "MBP.DisplayName": "M B P",
+    "StoryP7.DisplayName": "Story P7",
+    "LIP4.DisplayName": "L I P4",
+    "PP.DisplayName": "P P",
+    "BloodgodBP.DisplayName": "Bloodgod B P",
+    "Bombblp.DisplayName": "Bombblp",
+    "BloodgodAP.DisplayName": "Bloodgod A P",
+    "AMHSP.DisplayName": "A M H S P",
+    "BombDP.DisplayName": "Bomb D P",
+    "COSPS.DisplayName": "C O S P S",
+    "RRP2.DisplayName": "R R P2",
+    "RRP3.DisplayName": "R R P3",
+    "SwingLightR2.DisplayName": "Swing Light R2",
+    "AKRP.DisplayName": "A K R P",
+    "DEBP.DisplayName": "D E B P",
+    "SwingLightP1.DisplayName": "Swing Light P1",
+    "ESMP2.DisplayName": "E S M P2",
+    "MagicRing.DisplayName": "Magic Ring",
+    "LightBeam.DisplayName": "Light Beam",
+    "Charge.DisplayName": "Charge",
+    "MagicRing2.DisplayName": "Magic Ring2",
+    "ChargeP.DisplayName": "Charge P",
+    "TMP.DisplayName": "T M P",
+    "NeP.DisplayName": "Ne P",
+    "BombPPP.DisplayName": "Bomb P P P",
+    "BAP.DisplayName": "B A P"
+  },
+  "NPCs": {
+    "ForanderaNPC": {
+      "DisplayName": "The Star Facilitator",
+      "TownNPCMood": {
+        "Content": "Hello!If you need anything,please go here.",
+        "NoHome": "No home for me now.Have you got a room for me?I will pat for it...maybe.",
+        "FarFromHome": "I think I got a lost.",
+        "LoveSpace": "Forest...Silent,peaceful,enough.",
+        "DislikeCrowded": "Maybe these guys did not like this place.So crowded.",
+        "HateCrowded": "Is this called a 'prison'?",
+        "LikeNPC_Princess": "Of course,{NPCName}is interesting.",
+        "Princess_LovesNPC": "I like {NPCName}。",
+        "LoveNPC": "我非常喜欢{NPCName}。",
+        "LikeNPC": "我喜欢{NPCName}。"
+      }
+    },
+    "BloomofBloodBoss.DisplayName": "Bloom of Blood",
+    "BloodTree.DisplayName": "Blessed Blood Tree",
+    "BloodTree2.DisplayName": "Cursed Blood Tree",
+    "EyeofMec.DisplayName": "Eye of Mec",
+    "EyeofMec2.DisplayName": "Eye of Mec",
+    "EyeofMec3.DisplayName": "Eye of Mec",
+    "OrderVolition.DisplayName": "Order Volition",
+    "RinaNPC": {
+      "TownNPCMood": {
+        "HateCrowded": "We are like fish in a jar.",
+        "DislikeCrowded": "Some crowded.What crowded? Human.",
+        "LoveSpace": "This place is good.I am glad to be buried into the land.",
+        "FarFromHome": "Too long to back,no light,no road.",
+        "NoHome": "Some one just like me is strolling.",
+        "Content": "Everything is OK.Just keep going.",
+        "LikeNPC_Princess": "Of course,{NPCName}is interesting.",
+        "Princess_LovesNPC": "I like {NPCName}。",
+        "LoveNPC": "我非常喜欢{NPCName}。",
+        "LikeNPC": "我喜欢{NPCName}。"
+      },
+      "DisplayName": "The Lamplighter"
+    },
+    "Archon": {
+      "TownNPCMood": {
+        "HateCrowded": "Too crowded.Minus.",
+        "DislikeCrowded": "Crowded.Minus.",
+        "LoveSpace": "This place is good.Plus.",
+        "FarFromHome": "Have home, can't back.",
+        "NoHome": "No home now.",
+        "Content": "Overall passing score.",
+        "LikeNPC_Princess": "I like {NPCName}。",
+        "Princess_LovesNPC": "I like {NPCName}。",
+        "LikeNPC": "我喜欢{NPCName}。"
+      },
+      "DisplayName": "The Archor"
+    },
+    "FbossMain.DisplayName": "Divinity of Despair, Forandera",
+    "Fboss2.DisplayName": "Seeds of Despair",
+    "Fboss1.DisplayName": "Seeds of Despair",
+    "Fboss4.DisplayName": "Seeds of Despair",
+    "Fboss3.DisplayName": "Seeds of Despair",
+    "Fboss6.DisplayName": "Seeds of Despair",
+    "Fboss5.DisplayName": "Seeds of Despair",
+    "Cockroach.DisplayName": "Cockroach",
+    "AtmosphericBiota.DisplayName": "Atmospheric Biota",
+    "AMHSBoss.DisplayName": "Atmospheric Maternal Heterogeneity Syndrome",
+    "ESMPOW.DisplayName": "Wander WM-143-A",
+    "Iceworm.DisplayName": "Iceworm",
+    "Test1.DisplayName": "Cockroach Plus",
+    "PlagueHarpy.DisplayName": "Plague Harpy",
+    "Test2.DisplayName": "Death Hunter",
+    "KCNPC": {
+      "DisplayName": "KC Army Member",
+      "TownNPCMood": {
+        "Content": "我很满足。",
+        "NoHome": "我讨厌没有家。",
+        "FarFromHome": "我离家太远了。",
+        "LoveSpace": "我非常喜欢有这么大的空间。",
+        "DislikeCrowded": "我不喜欢这么拥挤。",
+        "HateCrowded": "我讨厌这么拥挤。",
+        "LikeNPC_Princess": "我喜欢 {NPCName}。",
+        "Princess_LovesNPC": "我喜欢 {NPCName}。"
+      }
+    },
+    "ComNPC": {
+      "TownNPCMood": {
+        "Princess_LovesNPC": "I like {NPCName}。",
+        "LikeNPC_Princess": "I like {NPCName}。",
+        "HateCrowded": "Crowded?",
+        "DislikeCrowded": "Crowded.No.",
+        "LoveSpace": "Big place for me to play VR!",
+        "FarFromHome": "A long long way from my home.",
+        "NoHome": "No home for me?",
+        "Content": "Good."
+      },
+      "DisplayName": "Community Committee Member"
+    },
+    "DeadBoss.DisplayName": "Dead Falcon A-120",
+    "Meg_4.DisplayName": "Titan Epifocus",
+    "Meg_3.DisplayName": "Titan Epifocus",
+    "Meg_2.DisplayName": "Titan Epifocus",
+    "Meg.DisplayName": "Titan Epifocus",
+    "Jworm.DisplayName": "Moulty Heritage",
+    "Jworm_Body2.DisplayName": "Moulty Heritage",
+    "Jworm_Tail.DisplayName": "Moulty Heritage",
+    "WMBoss.DisplayName": "Wandering Mech-143",
+    "LamplighterBoss.DisplayName": "The Lamplighter",
+    "L21.DisplayName": "Sunset star",
+    "LLD.DisplayName": "Sunset star",
+    "LLU.DisplayName": "Sunset star",
+    "LRD.DisplayName": "Sunset star",
+    "LRU.DisplayName": "Sunset star",
+    "MegS.DisplayName": "Long Night",
+    "MegS_2.DisplayName": "Long Night",
+    "MegS_3.DisplayName": "Long Night",
+    "MegS_4.DisplayName": "Long Night",
+    "HuskHead.DisplayName": "Husk Head",
+    "GhostKnight.DisplayName": "Ghost Knight",
+    "ForanderaFNPC.DisplayName": "Forandera",
+    "Aeroplankton2.DisplayName": "Plague Source",
+    "Aeroplankton.DisplayName": "Aeroplankton",
+    "ACBH.DisplayName": "ACBH-102 Thunder",
+    "BloodGodBoss.DisplayName": "Causes and Consequences of Tyranny, the Blood God",
+    "BloodTree3.DisplayName": "Blood Tree3",
+    "YixiangNPC.DisplayName": "Iris Commander \"X.Y.T\"",
+    "MegDamage.DisplayName": "Meg Damage",
+    "CBM422.DisplayName": "C B M422",
+    "SalmonSalar.DisplayName": "Salmon Salar"
+  },
+  "Dialogue": {
+    "ForanderaNPC": {
+      "StandardDialogue1": "I heard the echoes of terra. The world is still filled with suffering, but we will solve it.",
+      "StandardDialogue2": "What's the color of your heart?",
+      "StandardDialogue3": "Blood magic is out of the ordinary,but that is only a mirror,a mirror of the cruel world.",
+      "StandardDialogue4": "Get lots of money from me? I have no comment.Just be happy.Really...",
+      "StandardDialogue5": "Even if you endure hardships, don't stop. Keep moving forward, you can do it!",
+      "StandardDialogue6": "My past? That's a secret. My current task is to assist you.",
+      "StandardDialogue7": "Even though fate is so cruel, those small animals are still surviving. Every life has meaning.",
+      "StandardDialogue8": "What is meant by 'the only one you can trust is me?'",
+      "StandardDialogue9": "Why am I not affected by Blood Moon? Uh......You can try to let Blood Moon be influenced by you.",
+      "StandardDialogue10": "The world is even more beautiful because of you......At least I would think so.",
+      "StandardDialogue11": "You know what? Even super large ships cannot do without the simplest steel plates. So we need to start with the best steel plate.",
+      "StandardDialogue12": "Do you feel who is watching us?",
+      "StandardDialogue13": "Would you like to stop for a while? Now, I would rather hear your voice.",
+      "StandardDialogue14": "Oh, are you here? Can I help you?",
+      "StandardDialogue15": "The belief of jungle lizards can give the stone statue such powerful power How much connection does faith and divinity have?",
+      "StandardDialogue16": "Although it doesn't seem like the question I raised, I still want to ask: How would you like to live?",
+      "StandardDialogue17": "Miss community committee member? She is good to all of us. Her ears are soft!",
+      "StandardDialogue18": "Spring is the season of growth for all things and the season of hope. The blooming flowers on the grassland are also a memorable scenery.",
+      "StandardDialogue19": "Although......Well, this scene is indeed a bit scary. I mean it.",
+      "StandardDialogue20": "I want to hear the voice of God .You want to become a god? Haha, it's not necessarily true.",
+      "StandardDialogue21": "Oh, my goodness ,Why are you here? I'll protect you......try my best.",
+      "StandardDialogue22": "If I could see more scenery with you, I believe I would be truly happy.",
+      "StandardDialogue23": "If someday I were to become some kind of evil god... Hmm. You know I’d never want to hurt anyone.",
+      "Pure": "Purification"
+    },
+    "RinaNPC": {
+      "StandardDialogue1": "Remember your way,terrarian.We always align.",
+      "StandardDialogue2": "Forandera have her own secrets.I respect her choise.",
+      "StandardDialogue3": "My weapons come from myself.If you want,you can take them.But the cost...you know that.",
+      "StandardDialogue4": "I am a great wizard,Do you belive it? So,actually I am a god,would you believe it again?",
+      "StandardDialogue5": "You need to go further, further. Until I can't even see it.",
+      "StandardDialogue6": "Try riding a plastic pony, holding a cardboard sword, and charging towards a windmill!",
+      "StandardDialogue7": "What is meant by 'the one looks orange'? The barrage I fired was clearly blue!",
+      "StandardDialogue8": "Where is your door? I can't knock. I can't do everything.",
+      "StandardDialogue9": "When it's extremely dark, I will light a lamp for you.",
+      "StandardDialogue10": "Perhaps there is still knowledge in this world that brings me joy but has not been discovered by me.",
+      "StandardDialogue11": "Do you know the theory of the subconscious? Forandra used it to create a powerful metal. Perhaps one day she will let you use it.",
+      "StandardDialogue12": "Having that guy around will make me much more relaxed. But that doesn't mean I'm willing to look up at him.",
+      "StandardDialogue13": "99% of the enemies here are not a threat. Uh, I'm not your bodyguard.",
+      "StandardDialogue14": "Who has eyes on their brain? Oh my god,Your story ruined this beautiful day.",
+      "StandardDialogue15": "I once had a friend......Before she said goodbye to me, she returned the gift I had given her. I will never forget her.",
+      "StandardDialogue16": "Revive? Blasphemy. But looking back, I haven't done much either. If one day I am punished by heaven, stay away from me.No, you can't run either.",
+      "StandardDialogue17": "That little cat who likes coins? Well, ivery fun. I gave her a little favor.Keep it confidential, don't say it was me who did it!",
+      "StandardDialogue18": "Bathing in the warm sunset, lying down peacefully in the maple forest, watching the fruits ripen, is truly a great happiness.",
+      "StandardDialogue19": "Want to see how I made a fool of myself under the Blood Moon? Thinking beautifully. The moon is not worthy of competing with the sun.",
+      "StandardDialogue20": "The Sun？Perhaps the sun has already died.",
+      "StandardDialogue21": "What are you staring at me for? Do I look that good?",
+      "StandardDialogue22": "This isn’t a shrine maiden robe, darling, but it still looks gorgeous, doesn’t it?",
+      "StandardDialogue23": "What do you really long for? Battle? Growing stronger? Or perhaps... Hehe, I’d rather guess it myself."
+    },
+    "Archon": {
+      "StandardDialogue1": "The real face? That's not good for you.",
+      "StandardDialogue2": "Many of my products come from citizens, except for the one that looks orange.",
+      "StandardDialogue3": "Want to challenge me? If you can prove yourself, I don't mind having a competition with you.",
+      "StandardDialogue4": "Never give up.Never be a yielder.Never fall into depravity.",
+      "StandardDialogue5": "Sharing an observation: I had to share some serious parts.",
+      "StandardDialogue6": "There's no need to fuss over the future. Have you finished what you should be doing now?",
+      "StandardDialogue7": "I just need to stand here, and others will understand what I mean. I didn't actually move at all.",
+      "StandardDialogue8": "The theory of the lamplighter differs from mine, but sometimes we still need to collaborate.",
+      "StandardDialogue9": "Next time you come in, knock on the door first. If there is no door, knock on the platform.",
+      "StandardDialogue10": "Share a story: There was a king of the jungle who loved bees. Be careful when you go to the jungle to deal with bees.",
+      "StandardDialogue11": "Terra Emperor? I am not the Terra Emperor.",
+      "StandardDialogue12": "Neither I nor that guy will be responsible for things that shouldn't exist. Be prepared before facing the test.",
+      "StandardDialogue13": "Share an observation: the core strength of humans is stronger than that of worms. As long as you run fast enough, worms won't be able to catch up with you.",
+      "StandardDialogue14": "Are you buying my product because you don't have silk to make an automatic fishing machine?",
+      "StandardDialogue15": "A person's strength may not necessarily be efficient, and the power of unity will also be comparable to that of gods. That's why the term 'Archon' was formed.",
+      "StandardDialogue16": "My clothes? You can get one from anywhere. But what really matters is that strong enough heart.",
+      "StandardDialogue17": "The community committee member takes her work very seriously. Although she has some language \"characteristics\", I am certain of her work.",
+      "StandardDialogue18": "I once strolled in the snowy plains on winter nights. Respectful, calm, without a trace of dirt. Only in this way can we temporarily forget those things that we have to remember.",
+      "StandardDialogue19": "Applying for additional military supplies requires presenting results first.",
+      "StandardDialogue20": "There is not only one enemy in the world, nor is there only one friend. In this battlefield where numerous forces are intertwined and tearing apart, the true winner has not yet been determined.",
+      "StandardDialogue21": "How did my army survive in such a difficult environment? Beliefs, strategies, and I called for a courier.",
+      "StandardDialogue22": "Rare celestial phenomena. Those monsters? Speak to the truth.",
+      "StandardDialogue23": "Do you see it? A new storm is stirring in the distance."
+    },
+    "KCNPC": {
+      "StandardDialogue1": "Stop, regular security check....... Okay, you can go now.",
+      "StandardDialogue2": "In principle, I should not provide services to you, but the military and civilians are one family ,do you understand?",
+      "StandardDialogue3": "The Grand Archon? If you see him, please give him my regards.",
+      "StandardDialogue4": "This is the King Cobra Field Army. On the orders of the Grand Archon, we will protect your safety.",
+      "StandardDialogue5": "Discovered by passersby? It seems that my covert techniques still need training.",
+      "StandardDialogue6": "Scale the highest peaks, dive the deepest abysses; we blaze the trail at the forefront.Ride the raging storm, command the rolling thunder; we build the palace of victory.",
+      "StandardDialogue7": "Hold your fire! We’re allies. Don’t cause unnecessary battle losses.",
+      "StandardDialogue8": "This armor looks awesome? Haha buddy, your gear is pretty cool too."
+    },
+    "ComNPC": {
+      "StandardDialogue1": "Morning meow! Want to see the construction of community members meow?",
+      "StandardDialogue2": "Cheer up your spirit meow!",
+      "StandardDialogue3": "You say Forandera meow? Cute meow!",
+      "StandardDialogue4": "The the the aaarchon? Why he is here meow? I am afraid......",
+      "StandardDialogue5": "Rina meow! She teased me meow! She also looks like a cat meow!",
+      "StandardDialogue6": "The creaking sound of opening and closing doors is terrifying! What? What is \"fixed fate\" meow?",
+      "StandardDialogue7": "Now we can help others handle the goods! so happy meow!",
+      "StandardDialogue8": "I heard that in another Terra, there was a meow like me that was shattered into dust and raised... It's so scary meow! I definitely don't want to live in this world in the form of dust in the future, meow!",
+      "StandardDialogue9": "Subscribe Forandera mod meow! Subscribe Forandera mod thanks meow!",
+      "StandardDialogue10": "Do you like shiny things, meow? That's right, coins! Hand it over, meow!",
+      "StandardDialogue11": "Do you want to join the Forandera community meow? Let's work together for a better tomorrow, Meow!",
+      "StandardDialogue12": "Nothing is more important than a cup of iced cola in the midst of summer! Just combing through the fur can be troublesome, meow .....",
+      "StandardDialogue13": "Ciallo~(/ • w < )^ [i:75]",
+      "StandardDialogue14": "Re.GT，iCloudy ,子神木,Qohe, Kevi ,Starfurry,桐坂,Disaster_Horror,ChatLiu,Huangmo86,叶阳淮云醉巧，幻梦,，You did a god job！",
+      "StandardDialogue15": "Hah!Meow!Boom!",
+      "StandardDialogue16": "Wahhhhhh!Monster!",
+      "StandardDialogue17": "Never give up, meow. Don’t use respawn to reset your state, meow. It’ll hurt, meow."
+    },
+    "YixiangNPC": {
+      "StandardDialogue1": "I really hope the future won’t just be days of fighting demons with a blade in each hand.",
+      "StandardDialogue2": "You may not have heard of me, but I’ve been watching you for a while.",
+      "StandardDialogue3": "Suddenly craving coffee... I wonder how everyone in the town is doing.",
+      "StandardDialogue4": "Compared to other units, Iris tends toward rapid response and area takeover. Our presence means this area is moving toward hope... well, toward hope.",
+      "StandardDialogue5": "Need a hand? Next time we meet might not be anytime soon.",
+      "StandardDialogue6": "As long as we’re here, the future will see peace—real peace."
+    }
+  },
+  "TextBboss1": "Crazy blood began to boil ......A new offensive has begun!",
+  "TextBboss2": "The blessed blood has been resurrected!",
+  "TextBboss3": "The cursed blood has been resurrected!",
+  "TextFboss1": "Radiance blooms from the cocoon shell......",
+  "TextFboss2": "The real prove start again!",
+  "TextFboss3": "The Star Facilitator's divinity effected the Divinity of Despair.Boss autocatically deducts health points!",
+  "TextBoBn": "Bloom of Blood",
+  "TextDoDn": "Divinity of Despair, Forandera",
+  "TextDeadn": "Dead Falcon A-120",
+  "TextDeadn1": "The plague is approaching!",
+  "BloodgoldBonus": "Increase 10% damage,20 maxhp and 1 life regen",
+  "TextMeg": "Titan Epifocus",
+  "TextWM": "Wandering Mech-143",
+  "BronyaBonus": "Increase 100 life max, Increase 2s max flying time and 1 max mimion",
+  "StaroverBonus": "Increase 5% damage and crit of your metier,you will move very fast",
+  "StaroverBonus2": "Increase 2 max minion,you will move very fast",
+  "TextLamp1": "About to Unleash: Hear the Call of the Apocalypse",
+  "TextLamp2": "About to Unleash: Bid Farewell to the Light of the Past",
+  "TextLamp3": "About to Unleash: Survivors Drown in the Dead Sea",
+  "TextLamp4": "About to Unleash: Grant Sleep to the Lost",
+  "Texttalk0": "It's really not easy to come here, traveler.",
+  "Texttalk1": "You have come such a long way... you have not disappointed their expectations.",
+  "Texttalk2": "But this is not the end. Far from it.",
+  "Texttalk3": "If you cannot pass my test, then you cannot face the next enemy either.",
+  "Texttalk4": "Are you ready？",
+  "Texttalk5": "Don't easily fall with the sun!",
+  "Texttalk6": "Time never stops, just like your journey. I believe you are prepared to face even more terrifying things.",
+  "Texttalk7": "The real River Styx is much longer than this......",
+  "Texttalk8": "Excellent! There are very few people who can force me to do this, you can be considered one.",
+  "Texttalk9": "So, in this proof, seize your opportunity！",
+  "Texttalk10": "The explosion of a supernova will never end until its heroic death......",
+  "Texttalk11": "Go beyond me and become a true god, traveler!",
+  "Texttalk12": "Are you using invincibility or what? This is no fun anymore, y'know......",
+  "Texttalk13": "I'll admit you're tough enough to hang in there, but it's over now. I'm tired.",
+  "Texttalk14": "Even if you beat me now, I still refuse to be your wife.",
+  "TextFboss11": "Newborn children, even before they learn to walk or speak, will perceive what kind of world this is on their own.",
+  "TextFboss12": "From the moment I was born, I could feel the earth's sorrows. This is a secret I never shared with them.",
+  "TextFboss13": "Back then, I asked the world: Why must we endure all this suffering?",
+  "TextFboss14": "But now, I understand how to live up to this innate gift.",
+  "TextFboss15": "I will purify them, even if their obsessions run deeper than I can bear. I will keep searching for ways, until...",
+  "TextFboss16": "Until I dedicate my life to this world—let the polluted be purified, the confined be freed, and the fallen be redeemed.",
+  "TextFboss17": "Thank you, Traveler. At the moment I touched the answer, you stood firmly by my side.",
+  "TextFboss18": "I, Forandera, swear by my name: this will not be a story of despair. It will be the beginning of [Rebirth].",
+  "TPOF1": "Forandera arrived!",
+  "TPOF2": "The Star Facilitator Forandera has been revived!",
+  "TextGK": "Ghost Knight",
+  "TexttalkCPAP": "The CPAP is useless in single player.Just sell at a good price.",
+  "TextRina": "Unheroic hero,The Lamplighter",
+  "FF1": "I'll protect you!",
+  "FF2": "Can you treat me to some orange juice once this is all over?",
+  "FF3": "Right, flapping my wings is exhausting, even if they’re made of magic.",
+  "FF4": "Can we stay together always? I mean...if?",
+  "FF5": "It’s pouring! Want to share an umbrella?",
+  "FF6": "I’ll have to do the laundry when we get back...",
+  "FF7": "Exercising more is good for your health.",
+  "FF8": "Where is the sun?",
+  "FF9": "Today is for strolling, not for fighting.",
+  "FF10": "Good evening! Would you like me to make you a little night-light?",
+  "FF11": "Do I have to work the night shift again?",
+  "FF12": "May the moon be with you as you sleep.",
+  "FF19": "Why do the stars shine so bright in the sky when most of people are sleeping in nigh?",
+  "FF13": "It’s a bit cold... don’t you think?",
+  "FF14": "Aren’t the little creatures here a little too hyper?",
+  "FF15": "Hot. Hot. Hot. Quack quack quack.",
+  "FF16": "I don’t think I belong here. I want to go home.",
+  "FF17": "What a harsh environment...",
+  "FF18": "This place is beautiful yet eerie.",
+  "FF20": "Dead Falcon... may these heroes rest in peace.",
+  "FF20a": "Watch out for falling bombs!",
+  "FF21": "Blood God... I will not back down this time!",
+  "FF21a": "Be careful! It inflicts a terrifying bleeding effect!",
+  "FF22": "It’s exactly the same as what I saw in my dreams...",
+  "FF23": "W-What is this?!",
+  "FF23a": "It looks like a train is flying right at us!",
+  "FF24": "I have to fight Rina? Really?",
+  "FF24a": "It’s the first time I’ve seen her wield such immense power...",
+  "FF25": "Did something strange just fly past?",
+  "FF26": "Tonight doesn’t feel right...",
+  "FF26a": "What a strong stench of blood...",
+  "FF27": "When will this day ever end...",
+  "FF28": "So many ice chunks flying around! Stay safe!",
+  "FF29": "This reminds me of old Halloweens. I had way more fun back then.",
+  "FF30": "Will I live to see tomorrow’s sun?",
+  "FF31": "These things are such a nuisance...",
+  "FF32": "I feel a little dizzy...",
+  "FF33": "Getting some fresh air is pretty nice.",
+  "FF34": "Grrrr......",
+  "FF35": "Do the things you can, and do them well......",
+  "FF36": "When will the flying bullets turn into white doves?",
+  "FF37": "How many pieces of wood does the workbench need? Four? Or ten?",
+  "FF38": "What does \"Taishou Maid\" mean?",
+  "FF39": "Copy that, moving out!",
+  "FF40": "In the name of love and justice! ... Oops, my bad.",
+  "FF41": "I used to dream about strange things......",
+  "FF42": "The moon is beautiful tonight. Let's go look at it!",
+  "FF43": "Insects fly, insects fly, who are you thinking of～",
+  "FF44": "I wonder what Rina is doing......",
+  "FF45": "Whoa, hello! You better watch out for your safety too.",
+  "FF46": "No, I can't hold on much longer......",
+  "FF47": "We've come such a long, long way.",
+  "FF48": "The world isn't perfect, but I still love it.",
+  "FFbag": "Open bag",
+  "FFreap": "Everyday gift",
+  "FFed": "Need some time, just take a look tomorrow",
+  "AMHStxt": "A highly dangerous heavy plague polymer with a fearsome humanoid maw.",
+  "Archontxt": "If anyone is fit to be a commander, it is none other than him.",
+  "ABtxt": "A bizarre atmospheric plague polymer, twisted and deformed, that preys on living creatures in the sky.",
+  "BoBtxt": "An incomplete Blood God, once severely wounded by a human hero from the \"Iris\". It embodies the suffering and agony buried deep beneath the ground.",
+  "Comtxt": "Meow, follow the Community Member, meow, thank you for following the Community Member!",
+  "Deadtxt": "A peregrine gunship infected by the atmospheric plague. Its broken form stands for the final stand of its crew.",
+  "ESMPOWtxt": "A patrolling mining probe capable of firing energy beams.",
+  "Fbosstxt": "The god of despair has corrupted Forandera. Take back everything that rightfully belongs to you.",
+  "Foranderatxt": "Just a young maiden willing to walk by your side.",
+  "GKtxt": "A monster from Forandera's dreams, where guardianship and darkness dwell side by side.",
+  "Husktxt": "The Skin-stealing Parasite has invaded Terraria! Don’t forget to get treated after infection!",
+  "Icewormtxt": "A strange worm with a thick ice carapace, blessed with an indomitable will.",
+  "Jwormtxt": "A massive worm from the moldy, damp depths, fighting to fill its belly.",
+  "KCtxt": "An elite warrior from the Archon's King Cobra Field Army, fighting for you with powerful powered exoskeletons.",
+  "LampBosstxt": "Nameless, unhonored. Its very existence is the best defiance against nothingness.",
+  "Megtxt": "This is insane! Who would’ve guessed there’d be such a gigantic worm down here?",
+  "Plaguetxt": "A harpy infected by the atmospheric plague. It seems the plague is lethal to both humans and humanoid beings.",
+  "Rinatxt": "An utterly elegant lady, idle yet omnipotent.",
+  "WMtxt": "An ancient mining machine from the deepest underground, lingering in solitude.",
+  "Aerotxt": "The ultimate result of the atmospheric plague, the god of the sky, the imperfect ultimate existence. Now, the pure seed of the atmosphere has finally been born. It is no longer a despicable beast, but a god that ascends to the heavens.",
+  "Aero2txt": "Advanced plague creature, following the plague mother's actions.",
+  "error1": "error-modplayer==null.If you find this, plz report it to the author-Forandera",
+  "Yixiangtxt": "The commander of Iris force, the previewer owner of Lunar Iris, the hero who nearly repel the Blood God......",
+  "DeathReason1": "A Human Does Not Fear Death!",
+  "DeathReason2": "s life loan has come due.",
+  "Buffs": {
+    "ForanderaPetBuff": {
+      "DisplayName": "Forandera",
+      "Description": "My friend: add 20% all damage"
+    },
+    "BloodCollapseBuff": {
+      "DisplayName": "Blood Collapse Buff",
+      "Description": "Profuse bleeding"
+    },
+    "BloodPetBuff": {
+      "DisplayName": "Blood Pet Buff",
+      "Description": "emmmmm"
+    },
+    "ForanderaDebuff": {
+      "DisplayName": "Mental Trauma",
+      "Description": "Collapse!"
+    },
+    "Mutation": {
+      "DisplayName": "Mutation",
+      "Description": "It is not good......"
+    },
+    "RadiationBuff": {
+      "Description": "Decrease damage and health",
+      "DisplayName": "Radiation Buff"
+    },
+    "DeathSeaBuff": {
+      "Description": "Do not forget that you will eventually die",
+      "DisplayName": "Death Sea"
+    },
+    "StunBuff": {
+      "DisplayName": "Stun Buff",
+      "Description": "Decrease the knockback endurence of NPC,decrease the speed of player"
+    },
+    "CollapseDebuff": {
+      "DisplayName": "Collapse Debuff",
+      "Description": "Decrease 50 defense(50% for NPC)"
+    },
+    "DeadBossBuff": {
+      "DisplayName": "Gene Breakdown",
+      "Description": "You have become very fragile"
+    },
+    "KevinBuff": {
+      "DisplayName": "Immunity Buff",
+      "Description": "Immunity"
+    },
+    "ForanderaPet1Buff": {
+      "DisplayName": "Forandera Pet-V Buff",
+      "Description": "Always......"
+    },
+    "Starover": {
+      "DisplayName": "Starover",
+      "Description": "Low power......"
+    },
+    "ShiningburnBuff": {
+      "DisplayName": "Shiningburn Buff",
+      "Description": "I am Fire!"
+    },
+    "SCSBuff": {
+      "Description": "A parry attack!",
+      "DisplayName": "Star Cross"
+    },
+    "HuskDebuff": {
+      "Description": "Mods.Forandera.Buffs.HuskDebuff.Description",
+      "DisplayName": "Husk Debuff"
+    },
+    "ELYBuff": {
+      "DisplayName": "Love and Pity",
+      "Description": "Increase 10% damage,skill cooldown."
+    },
+    "Nion": {
+      "Description": "Stars will protext you",
+      "DisplayName": "Nion"
+    },
+    "BloodSumBuff": {
+      "DisplayName": "Blood Sum",
+      "Description": "A blood beetle will protext you"
+    },
+    "TomatoBuff": {
+      "DisplayName": "Tomato?",
+      "Description": "What is this?"
+    },
+    "FingerBuff": {
+      "Description": "Cool bone!",
+      "DisplayName": "Finger Buff"
+    },
+    "BloodCollapseBuff2": {
+      "Description": "Niver Fade",
+      "DisplayName": "Blood Collapse - Endnesss Red"
+    },
+    "GhostHotBuff": {
+      "Description": "Wave!",
+      "DisplayName": "Ghost Hot"
+    },
+    "Starover2": {
+      "Description": "You cannot move quickly",
+      "DisplayName": "Starover-Palsy"
+    },
+    "FoodBuff4": {
+      "Description": "Above 50% HP: Increases Defense, slightly reduces Life Regeneration,Below 50% HP: Increases Life Regeneration, slightly reduces Defense",
+      "DisplayName": "Beverage Effect: Pink Dusk"
+    },
+    "FoodBuff3": {
+      "Description": "Slightly increases Damage and Defense",
+      "DisplayName": "Beverage Effect: Pearl Milk Tea"
+    },
+    "FoodBuff2": {
+      "Description": "Slightly increases Critical Strike Chance",
+      "DisplayName": "Beverage Effect: Light Fruit Tea"
+    },
+    "FoodBuff": {
+      "Description": "+8% Movement Speed",
+      "DisplayName": "Beverage Effect: Orange Juice"
+    },
+    "CPAPCooldown": {
+      "Description": "YOu cann not use CPAP",
+      "DisplayName": "CPAP Cooldown"
+    },
+    "ShieldingBuff": {
+      "Description": "You are shielding",
+      "DisplayName": "Shielding"
+    },
+    "FoodBuff5": {
+      "DisplayName": "Beverage Effect: Time Pieces",
+      "Description": "Increase your life max, decrease move speed"
+    },
+    "FoodBuff6": {
+      "Description": "Increase damage and attack speed ,decrease defense",
+      "DisplayName": "Beverage Effect: River of Oblivion"
+    },
+    "EvebladeBuff": {
+      "Description": "Eveblade ++",
+      "DisplayName": "Eveblade Plus"
+    },
+    "EvebladeBuff2": {
+      "Description": "Eveblade ++",
+      "DisplayName": "Eveblade Plus"
+    },
+    "Starover3": {
+      "Description": "Speed!",
+      "DisplayName": "Starover Plus"
+    },
+    "IzeroBuff": {
+      "Description": "Die or live",
+      "DisplayName": "Izero Buff"
+    },
+    "HonkaiBuff": {
+      "Description": "15% sumomon damage",
+      "DisplayName": "Honkai"
+    },
+    "ForanderaCooldown": {
+      "Description": "Used/Injured will get this buff.",
+      "DisplayName": "The Pact of Forever Cooldown"
+    },
+    "Desolate": {
+      "DisplayName": "Desolate",
+      "Description": "You fell not good......"
+    },
+    "FoodBuffCat": {
+      "Description": "Good luck and more fish!",
+      "DisplayName": "Food Effect: Catnip Candy"
+    },
+    "AeroBuff": {
+      "DisplayName": "Aero",
+      "Description": "Collapse"
+    },
+    "IrisBuff": {
+      "Description": "Iris ++",
+      "DisplayName": "Iris Buff"
+    },
+    "ScabbingBuff4": {
+      "Description": "The corresponding protection is temporarily ineffective",
+      "DisplayName": "Scabbing Buff"
+    },
+    "ScabbingBuff3": {
+      "Description": "The corresponding protection is temporarily ineffective",
+      "DisplayName": "Scabbing Buff"
+    },
+    "ScabbingBuff2": {
+      "Description": "The corresponding protection is temporarily ineffective",
+      "DisplayName": "Scabbing Buff"
+    },
+    "ScabbingBuff": {
+      "Description": "The corresponding protection is temporarily ineffective",
+      "DisplayName": "Scabbing Buff"
+    },
+    "BloodFear": {
+      "Description": "The Blood god is examining your courage",
+      "DisplayName": "Blood Fear"
+    },
+    "FoodBuffWine": {
+      "Description": "Increase 10% crit and 5 def",
+      "DisplayName": "Food Buff: Amethyst Wine"
+    },
+    "Alcohol": {
+      "Description": "Not so dizzy",
+      "DisplayName": "Alcohol"
+    },
+    "FoodBuffRiser": {
+      "Description": "You can cancel it...",
+      "DisplayName": "Food Buff: Riser"
+    },
+    "FoodBuffBob": {
+      "DisplayName": "Food Buff: B.O.B",
+      "Description": "Fight and wait to die...?"
+    },
+    "GDBuff": {
+      "DisplayName": "Desecrate",
+      "Description": "Hyperplasia....."
+    },
+    "DyingheartBuff": {
+      "Description": "Still Alive!",
+      "DisplayName": "Dyingheart Buff"
+    },
+    "Hope": {
+      "Description": "Increase 2 life regen and 20% atk speed",
+      "DisplayName": "Hope"
+    }
+  },
+  "WorldGen": {
+    "ExampleOrePassMessage": "Zirconium",
+    "BlessedWithExampleOreMessage": "Zirconium"
+  },
+  "Tiles.ZirconiumOre.MapEntry": "Zirconium Ore",
+  "BossChecklistIntegrationDynamic": {
+    "BloomofBloodBoss.SpawnInfo": " Use Blood Quartz Flower.",
+    "LamplighterBoss.SpawnInfo": "Defeat all bosses in the mod,get all kinds of Epic Fragments,Use Nameles Epic. ",
+    "WMBoss.SpawnInfo": "Use Starover Lingo. ",
+    "GhostKnight.SpawnInfo": "Hard mode,get and Use Distort Tales from Forandera",
+    "Meg.SpawnInfo": " After Golem, Use Resonic Folk ",
+    "DeadBoss.SpawnInfo": " Wipe out AMHS from hite altitude and space, Use Military Pager ",
+    "FbossMain.SpawnInfo": " After Moon Lord, get and use Arid Love from Forandera.",
+    "Aeroplnkton.SpawnInfo": "Use White Angel Control System ",
+    "Jworm.SpawnInfo": "Use Fusty Fungus ",
+    "AMHSBoss.SpawnInfo": "Use Fearful Pheromone ",
+    "Bloodgod.SpawnInfo": "Use Emblem of Holy Ashs "
+  },
+  "Keybinds": {
+    "ToggleSimpleUI.DisplayName": "Toggle Simple U I",
+    "ForanderaUI_Toggle.DisplayName": "Forandera U I_ Toggle"
+  },
+  "Configs": {
+    "ForanderaConfig": {
+      "DisplayName": "Forandera Config",
+      "AllowAutoConvert": {
+        "Label": "Allow the Star Facilitator Auto Convert",
+        "Tooltip": "Allows Forandera to automatically fly around the player.If true,Forandera can auto chance Town/Battle mode"
+      }
+    }
+  }
+}
